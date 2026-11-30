@@ -41,6 +41,9 @@ apps/slide-walkthrough/src/generated/
 apps/slide-walkthrough/public/
 apps/slide-walkthrough/build/
 
+# Local secrets (the apps need none; this is a safety net)
+.env
+.env.*
 # Temporary files
 *.tmp
 *.temp
