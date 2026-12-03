@@ -8,57 +8,57 @@ Record each shot as its own clip. The voice-over is written to be read at a calm
 
 ---
 
-## Act 1: The problem and why it matters (0:00–0:30)
+## Act 1: The problem and why it matters (0:00–0:36)
 
 ### Shot 1: Hook (0:00–0:10)
 - **On screen:** SkeleTeller Quest. The ghost walks into an area, the "Press E to view" bubble appears, and the SpectreGram screenshot opens with its numbered callouts.
 - **Text:** `A demo you can play.`
 - **Voice-over:** "This is a demo of my app SpectreGram. You don't watch it. You walk through it."
 
-### Shot 2: The problem (0:10–0:22)
+### Shot 2: The problem (0:10–0:26)
 - **On screen:** a plain GitHub README scrolling, a wall of text. Then a black card.
 - **Text:** `Most projects never get a good demo.` then `Making one takes days.`
 - **Voice-over:** "Most projects never get a good demo. Recording, editing and redoing it every time the app changes takes days, so people skip it, and visitors leave the README without ever seeing what the project does."
 
-### Shot 3: The promise (0:22–0:30)
+### Shot 3: The promise (0:26–0:36)
 - **On screen:** split screen, the game on the left and the Storybook on the right, both showing the same scene.
 - **Text:** `One file. Two demos. Drafted by Kiro.`
 - **Voice-over:** "SkeleTeller fixes that. Kiro drafts one storyboard file from your project, and it becomes two demos: a game and a storybook."
 
 ---
 
-## Act 2: What it is and how to use it (0:30–1:20)
+## Act 2: What it is and how to use it (0:36–1:26)
 
-### Shot 4: Step 1, point Kiro at a project (0:30–0:45)
+### Shot 4: Step 1, point Kiro at a project (0:36–0:51)
 - **On screen:** Kiro IDE chat. Paste `https://github.com/lanly-dev/SpectreGram` and start the `generate-storyboard` workflow. Jump-cut straight to the finished run summary.
 - **Text:** `Step 1: give Kiro a folder or a GitHub URL`
 - **Voice-over:** "Step one: give Kiro a project folder or a GitHub URL. A Kiro workflow reads the README, picks the best screenshots, writes the story and checks it."
 
-### Shot 5: Step 2, the storyboard (0:45–1:00)
+### Shot 5: Step 2, the storyboard (0:51–1:06)
 - **On screen:** `demo/storyboard.yml` open in Kiro. Scroll past the theme block (mood, avatar, props) and two scenes with captions and callouts.
 - **Text:** `Step 2: trim the storyboard`
 - **Voice-over:** "Step two: read the draft and trim it. It's one plain YAML file: seven scenes, the captions, numbered callouts on each screenshot, and a theme that picks the character and the look."
 
-### Shot 6: Step 3, the Kiro layer (1:00–1:12)
+### Shot 6: Step 3, the Kiro layer (1:06–1:18)
 - **On screen:** the `.kiro/` folder in Kiro. Click `specs/demo-game/requirements.md`, then `hooks/validate-storyboard.json`, then `steering/storyboard-drafting.md`, about 3 seconds each. Then save the storyboard and show the hook's validation passing.
 - **Text:** `Specs, hooks and steering in /.kiro`
 - **Voice-over:** "The whole thing was built spec-first in Kiro. A hook validates the storyboard every time you save, and a steering doc teaches Kiro how to write one."
 
-### Shot 7: Step 4, build (1:12–1:20)
+### Shot 7: Step 4, build (1:18–1:26)
 - **On screen:** terminal. Paste `npm run build -w apps/demo-game` and `npm run build -w apps/slide-walkthrough`. Jump-cut to both builds finished.
 - **Text:** `Step 3: build. Both apps, no app code.`
 - **Voice-over:** "Step three: build. Both apps come out of the same file, and you never touch app code."
 
 ---
 
-## Act 3: Quick run of the outputs (1:20–2:05)
+## Act 3: Quick run of the outputs (1:26–2:12)
 
-### Shot 8: SkeleTeller Quest (1:20–1:42)
+### Shot 8: SkeleTeller Quest (1:26–1:44)
 - **On screen:** reload the game so the counter starts at 0. Walk right, brush the pumpkin so it wobbles, press E next to it for the ghost's remark, open a station, close it, and see the check mark and `Seen 1 / 6`. Walk on to the exit and the confetti. Jump-cut the walking between areas.
 - **Text:** `Output 1: a game. One area per feature.`
 - **Voice-over:** "Output one is a game. Each area is one feature. Walk up to a screen to see it with its callouts. The ghost guides you, the props react, and the counter shows what you've seen."
 
-### Shot 9: SkeleTeller Storybook (1:42–2:02)
+### Shot 9: SkeleTeller Storybook (1:44–2:02)
 - **On screen:** the cover, then turn a page. Tap a numbered hotspot so its note appears. Tap a drawn object so it reacts. Show the ghost guide's hint. Press Read aloud for two seconds.
 - **Text:** `Output 2: a storybook. Read at your own pace.`
 - **Voice-over:** "Output two is a storybook of the same story. Turn the pages yourself, tap a hotspot to learn what that part of the screen does, or have it read aloud."
