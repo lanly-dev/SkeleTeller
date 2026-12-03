@@ -1,33 +1,115 @@
-# SkeleTeller demo video: script and shot list
+# SkeleTeller demo video script
 
-Target length: 2:40 (hard limit under 3:00). Public on YouTube.
-Record each shot as its own clip so any one can be redone. Browser in full screen
-(F11) so no browser chrome or bookmarks show. No music, or only music you made or
-hold rights to. No third-party logos on screen.
+**Length:** about 2:20 (the limit is under 3:00).
+**Structure:** problem (why it's worth it) → what it is → how to use it → quick run of both outputs → close.
+**Rules:** gameplay on screen by 0:10. No waiting on screen. Paste, don't type. No music you don't own. Full-screen browser (F11) so no tabs or bookmarks show.
 
-Voice-over is optional. If you skip it, the on-screen text carries the points.
+Record each shot as its own clip. The voice-over is written to be read at a calm pace; each line fits its time slot.
 
-| # | Time | On screen | On-screen text | Voice-over |
-|---|---|---|---|---|
-| 1 | 0:00–0:12 | Quest: the ghost walks into Area 2, the "Press E to view" bubble shows, the panel opens on the SpectreGram screenshot. | **One storyboard file. A game and a storybook.** | "This is a demo of my project SpectreGram, and you can play it." |
-| 2 | 0:12–0:20 | Hard cut to the Storybook cover, then one page turn. | **Same story, page by page.** | "And this is the same demo as a storybook. Both came from one file." |
-| 3 | 0:20–0:35 | Kiro IDE: `demo/storyboard.yml` open. Scroll slowly past the theme block and two scenes. | **demo/storyboard.yml: 7 scenes, a theme, callouts** | "Making demos is slow. SkeleTeller turns a project's story into one storyboard file, then builds both apps from it." |
-| 4 | 0:35–0:55 | Kiro: the `generate-storyboard` workflow given only `https://github.com/lanly-dev/SpectreGram`. Cut straight to the finished run summary. Do not show waiting. | **Kiro drafts it from a GitHub URL** | "I don't write the storyboard by hand. I give Kiro a folder or a GitHub URL, and a workflow reads the project, picks screenshots, drafts the storyboard and validates it." |
-| 5 | 0:55–1:10 | Kiro: `.kiro/` tree expanded. Click `specs/demo-game/requirements.md`, then `hooks/validate-storyboard.json`, then `steering/storyboard-drafting.md`. About 4 seconds each. | **Specs → hooks → steering, all in /.kiro** | "Every part was built spec-first in Kiro. A hook validates the storyboard each time I save, and a steering doc teaches Kiro how to draft one." |
-| 6 | 1:10–1:45 | Quest play: walk through two areas, brush the pumpkin (it wobbles), press E for the quip, open a station, close it and see the check mark and "Seen 2 / 6", reach the exit and the confetti. | **Walk. Look. Learn the project.** | "In the game, each area is one feature. Walk up to a screen to see it with its callouts. The ghost guides you, the props react, and the counter tracks what you've seen." |
-| 7 | 1:45–2:15 | Storybook: turn two pages, tap a numbered hotspot to reveal its note, tap a page object so it reacts, show the guide ghost bubble, press read aloud for two seconds. | **Tap the art. It answers.** | "The storybook is for reading at your own pace. Tap a hotspot to read about that part of the screen, or turn on read aloud." |
-| 8 | 2:15–2:30 | Split screen. Left: change one caption in `storyboard.yml` and save (the validate hook fires). Right: after the rebuild, the new caption shows in both apps. Jump-cut the build. | **Edit once. Both apps change.** | "Change the story once, rebuild, and both apps follow." |
-| 9 | 2:30–2:40 | README in the repo with the two live URLs and the MIT badge. | **Open source, MIT. Clone it, point Kiro at your project.** github.com/lanly-dev/SkeleTeller | "It's open source. Clone it, point Kiro at your own project, and get both demos." |
+---
 
-## Before recording
+## Act 1: The problem and why it matters (0:00–0:30)
 
-- Rehearse shot 6 once so the path through the game is quick.
-- For shot 8, prepare the edited caption in the clipboard; paste it, don't type it.
-- Pre-build both apps so shot 8 only needs a cut, not a wait.
-- Reset the game (reload) before shot 6 so the counter starts at 0.
+### Shot 1: Hook (0:00–0:10)
+- **On screen:** SkeleTeller Quest. The ghost walks into an area, the "Press E to view" bubble appears, and the SpectreGram screenshot opens with its numbered callouts.
+- **Text:** `A demo you can play.`
+- **Voice-over:** "This is a demo of my app SpectreGram. You don't watch it. You walk through it."
 
-## After recording
+### Shot 2: The problem (0:10–0:22)
+- **On screen:** a plain GitHub README scrolling, a wall of text. Then a black card.
+- **Text:** `Most projects never get a good demo.` then `Making one takes days.`
+- **Voice-over:** "Most projects never get a good demo. Recording, editing and redoing it every time the app changes takes days, so people skip it, and visitors leave the README without ever seeing what the project does."
 
-- Jump-cut every pause longer than half a second.
-- Check the final length is under 3:00 in the YouTube upload, not only in the editor.
-- Set the video to Public, then open the link in a private window to confirm it plays.
+### Shot 3: The promise (0:22–0:30)
+- **On screen:** split screen, the game on the left and the Storybook on the right, both showing the same scene.
+- **Text:** `One file. Two demos. Drafted by Kiro.`
+- **Voice-over:** "SkeleTeller fixes that. Kiro drafts one storyboard file from your project, and it becomes two demos: a game and a storybook."
+
+---
+
+## Act 2: What it is and how to use it (0:30–1:20)
+
+### Shot 4: Step 1, point Kiro at a project (0:30–0:45)
+- **On screen:** Kiro IDE chat. Paste `https://github.com/lanly-dev/SpectreGram` and start the `generate-storyboard` workflow. Jump-cut straight to the finished run summary.
+- **Text:** `Step 1: give Kiro a folder or a GitHub URL`
+- **Voice-over:** "Step one: give Kiro a project folder or a GitHub URL. A Kiro workflow reads the README, picks the best screenshots, writes the story and checks it."
+
+### Shot 5: Step 2, the storyboard (0:45–1:00)
+- **On screen:** `demo/storyboard.yml` open in Kiro. Scroll past the theme block (mood, avatar, props) and two scenes with captions and callouts.
+- **Text:** `Step 2: trim the storyboard`
+- **Voice-over:** "Step two: read the draft and trim it. It's one plain YAML file: seven scenes, the captions, numbered callouts on each screenshot, and a theme that picks the character and the look."
+
+### Shot 6: Step 3, the Kiro layer (1:00–1:12)
+- **On screen:** the `.kiro/` folder in Kiro. Click `specs/demo-game/requirements.md`, then `hooks/validate-storyboard.json`, then `steering/storyboard-drafting.md`, about 3 seconds each. Then save the storyboard and show the hook's validation passing.
+- **Text:** `Specs, hooks and steering in /.kiro`
+- **Voice-over:** "The whole thing was built spec-first in Kiro. A hook validates the storyboard every time you save, and a steering doc teaches Kiro how to write one."
+
+### Shot 7: Step 4, build (1:12–1:20)
+- **On screen:** terminal. Paste `npm run build -w apps/demo-game` and `npm run build -w apps/slide-walkthrough`. Jump-cut to both builds finished.
+- **Text:** `Step 3: build. Both apps, no app code.`
+- **Voice-over:** "Step three: build. Both apps come out of the same file, and you never touch app code."
+
+---
+
+## Act 3: Quick run of the outputs (1:20–2:05)
+
+### Shot 8: SkeleTeller Quest (1:20–1:42)
+- **On screen:** reload the game so the counter starts at 0. Walk right, brush the pumpkin so it wobbles, press E next to it for the ghost's remark, open a station, close it, and see the check mark and `Seen 1 / 6`. Walk on to the exit and the confetti. Jump-cut the walking between areas.
+- **Text:** `Output 1: a game. One area per feature.`
+- **Voice-over:** "Output one is a game. Each area is one feature. Walk up to a screen to see it with its callouts. The ghost guides you, the props react, and the counter shows what you've seen."
+
+### Shot 9: SkeleTeller Storybook (1:42–2:02)
+- **On screen:** the cover, then turn a page. Tap a numbered hotspot so its note appears. Tap a drawn object so it reacts. Show the ghost guide's hint. Press Read aloud for two seconds.
+- **Text:** `Output 2: a storybook. Read at your own pace.`
+- **Voice-over:** "Output two is a storybook of the same story. Turn the pages yourself, tap a hotspot to learn what that part of the screen does, or have it read aloud."
+
+### Shot 10: Edit once, both change (2:02–2:12)
+- **On screen:** split screen. Left: paste a new caption into `storyboard.yml` and save. Right: jump-cut to the rebuilt game and Storybook, both showing the new caption.
+- **Text:** `Edit once. Both demos update.`
+- **Voice-over:** "When your app changes, edit one line, rebuild, and both demos follow."
+
+---
+
+## Close (2:12–2:22)
+
+### Shot 11: Call to action
+- **On screen:** the repo README with the two live links and the MIT license. End on a card.
+- **Text:** `Open source, MIT` / `github.com/lanly-dev/SkeleTeller` / `Play: lanly-dev.github.io/SkeleTeller`
+- **Voice-over:** "SkeleTeller is open source. Clone it, point Kiro at your project, and give it a demo people will actually try."
+
+---
+
+## Full voice-over (for reading or text-to-speech)
+
+> This is a demo of my app SpectreGram. You don't watch it. You walk through it.
+>
+> Most projects never get a good demo. Recording, editing and redoing it every time the app changes takes days, so people skip it, and visitors leave the README without ever seeing what the project does.
+>
+> SkeleTeller fixes that. Kiro drafts one storyboard file from your project, and it becomes two demos: a game and a storybook.
+>
+> Step one: give Kiro a project folder or a GitHub URL. A Kiro workflow reads the README, picks the best screenshots, writes the story and checks it.
+>
+> Step two: read the draft and trim it. It's one plain YAML file: seven scenes, the captions, numbered callouts on each screenshot, and a theme that picks the character and the look.
+>
+> The whole thing was built spec-first in Kiro. A hook validates the storyboard every time you save, and a steering doc teaches Kiro how to write one.
+>
+> Step three: build. Both apps come out of the same file, and you never touch app code.
+>
+> Output one is a game. Each area is one feature. Walk up to a screen to see it with its callouts. The ghost guides you, the props react, and the counter shows what you've seen.
+>
+> Output two is a storybook of the same story. Turn the pages yourself, tap a hotspot to learn what that part of the screen does, or have it read aloud.
+>
+> When your app changes, edit one line, rebuild, and both demos follow.
+>
+> SkeleTeller is open source. Clone it, point Kiro at your project, and give it a demo people will actually try.
+
+---
+
+## Prep checklist
+
+- [ ] Pre-build both apps, so the build shot is only a jump cut.
+- [ ] Copy the GitHub URL and the new caption to the clipboard before recording, so you paste rather than type.
+- [ ] Have a finished `generate-storyboard` run ready to cut to.
+- [ ] Rehearse the game path in shot 8 once.
+- [ ] After shot 10, undo the caption edit in `demo/storyboard.yml` before committing anything.
+- [ ] Final cut under 3:00. Upload as Public on YouTube and check it plays in a private window.
