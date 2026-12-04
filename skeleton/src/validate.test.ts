@@ -4,7 +4,7 @@ import yaml from 'js-yaml';
 import { describe, expect, it } from 'vitest';
 import { validateStoryboard } from './validate';
 
-const SAMPLE = path.resolve(__dirname, '../examples/sample-project.yml');
+const SAMPLE = path.resolve(__dirname, '../examples/taskflow/storyboard.yml');
 
 /** A small valid storyboard that every negative case starts from. */
 function base(): any {

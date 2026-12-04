@@ -4,7 +4,7 @@ import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { prepareStoryboard } from './prepare';
 
-const SAMPLE = 'skeleton/examples/sample-project.yml';
+const SAMPLE = 'skeleton/examples/taskflow/storyboard.yml';
 let tmp: string;
 
 beforeEach(() => {
@@ -33,7 +33,7 @@ describe('prepareStoryboard', () => {
     prepareStoryboard(o);
     for (const name of ['title-bg', 'dashboard', 'quick-add', 'task-detail', 'github-integration', 'outro-bg']) {
       const copy = path.join(o.outAssets, 'assets', `${name}.png`);
-      expect(fs.readFileSync(copy).equals(fs.readFileSync(`skeleton/examples/assets/${name}.png`))).toBe(true);
+      expect(fs.readFileSync(copy).equals(fs.readFileSync(`skeleton/examples/taskflow/assets/${name}.png`))).toBe(true);
     }
   });
 

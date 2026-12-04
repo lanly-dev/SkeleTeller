@@ -1,5 +1,5 @@
 {
-  "name": "@skeleteller/slide-walkthrough",
+  "name": "@skeleteller/storybook",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -7,8 +7,8 @@
     "prepare": "tsx scripts/prepare.ts",
     "dev": "npm run prepare && vite",
     "build": "npm run prepare && tsc --noEmit && vite build",
-    "dev:sample": "npm run prepare -- ../../skeleton/examples/sample-project.yml && vite",
-    "build:sample": "npm run prepare -- ../../skeleton/examples/sample-project.yml && tsc --noEmit && vite build",
+    "dev:sample": "npm run prepare -- ../../skeleton/examples/taskflow/storyboard.yml && vite",
+    "build:sample": "npm run prepare -- ../../skeleton/examples/taskflow/storyboard.yml && tsc --noEmit && vite build",
     "test": "vitest run"
   },
   "devDependencies": {

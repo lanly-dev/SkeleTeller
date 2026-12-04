@@ -1,7 +1,7 @@
 # SkeleTeller
 
 <p align="center">
-  <img src="assets/icon.png" width="180" alt="SkeleTeller — a skeleton wizard conjuring a demo video from an open storybook">
+  <img src="docs/icon.png" width="180" alt="SkeleTeller — a skeleton wizard conjuring a demo video from an open storybook">
 </p>
 
 **A Kiroween 2026 Skeleton Crew Entry**
@@ -43,8 +43,8 @@ skeleton/              # The reusable template
 └── README.md         # How to use the skeleton
 
 apps/
-├── demo-game/        # App A, SkeleTeller Quest: storyboard → playable game
-└── slide-walkthrough/ # App B, SkeleTeller Storybook: storyboard → interactive slides
+├── quest/            # App A, SkeleTeller Quest: storyboard → playable game
+└── storybook/        # App B, SkeleTeller Storybook: storyboard → interactive slides
 
 demos/                # One folder per demoed project: storyboard + assets (drafted by Kiro)
 
@@ -60,8 +60,8 @@ demos/                # One folder per demoed project: storyboard + assets (draf
    npm run validate -- demos/<project>/storyboard.yml
    ```
 4. **Build the two apps** from `demos/<project>/`:
-   - Game: `npm run build -w apps/demo-game --demo=<project>`
-   - Slides: `npm run build -w apps/slide-walkthrough --demo=<project>`
+   - Game: `npm run build -w apps/quest --demo=<project>`
+   - Slides: `npm run build -w apps/storybook --demo=<project>`
    `--demo` can be left out while there is only one demo. Pushing to `main` publishes each demo at `/<project>/quest/` and `/<project>/storybook/`.
 
 See `skeleton/README.md` for the full procedure.

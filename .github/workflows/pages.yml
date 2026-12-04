@@ -56,9 +56,9 @@ jobs:
             echo "No demos yet, publishing the skeleton sample as /sample/"
           fi
           for name in ${demos:-sample}; do
-            if [ "$name" = sample ]; then sb=skeleton/examples/sample-project.yml; else sb="demos/$name/storyboard.yml"; fi
+            if [ "$name" = sample ]; then sb=skeleton/examples/taskflow/storyboard.yml; else sb="demos/$name/storyboard.yml"; fi
             echo "Building $name from $sb"
-            for pair in "demo-game:quest" "slide-walkthrough:storybook"; do
+            for pair in "quest:quest" "storybook:storybook"; do
               app=${pair%%:*}; route=${pair##*:}
               npm run prepare -w "apps/$app" -- "../../$sb"
               npm exec -w "apps/$app" -- vite build

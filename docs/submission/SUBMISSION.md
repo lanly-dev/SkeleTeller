@@ -50,7 +50,7 @@ The two apps are different kinds of thing: one you play, one you read. Both run 
 1. Clone the repo, open it in Kiro, and run `npm install`.
 2. Ask Kiro to draft a storyboard from your project folder or GitHub URL. The `generate-storyboard` workflow writes `demos/spectregram/storyboard.yml` and copies the screenshots it picks.
 3. Trim the draft. A hook validates it every time you save.
-4. Run `npm run build -w apps/demo-game` and `npm run build -w apps/slide-walkthrough`. Push, and GitHub Pages hosts both.
+4. Run `npm run build -w apps/quest` and `npm run build -w apps/storybook`. Push, and GitHub Pages hosts both.
 
 The art is drawn in code (SVG and canvas) from a theme block in the storyboard: a mood (cozy, neon, spooky, clean), a character (explorer, robot, ghost) and props. Every project gets its own look with no image files to make or license.
 
@@ -68,8 +68,8 @@ There are four specs, each with `requirements.md`, `design.md` and `tasks.md`:
 |---|---|
 | [`storyboard-schema`](https://github.com/lanly-dev/SkeleTeller/tree/main/.kiro/specs/storyboard-schema) | The storyboard format, the theme block, the shared validator |
 | [`storyboard-intake`](https://github.com/lanly-dev/SkeleTeller/tree/main/.kiro/specs/storyboard-intake) | Drafting a storyboard from a folder or a GitHub URL |
-| [`demo-game`](https://github.com/lanly-dev/SkeleTeller/tree/main/.kiro/specs/demo-game) | SkeleTeller Quest |
-| [`slide-walkthrough`](https://github.com/lanly-dev/SkeleTeller/tree/main/.kiro/specs/slide-walkthrough) | SkeleTeller Storybook |
+| [`quest`](https://github.com/lanly-dev/SkeleTeller/tree/main/.kiro/specs/quest) | SkeleTeller Quest |
+| [`storybook`](https://github.com/lanly-dev/SkeleTeller/tree/main/.kiro/specs/storybook) | SkeleTeller Storybook |
 
 After the first scaffold, every spec change was committed before the code that implements it. New features, such as the illustrated storybook and the game's living world, began as numbered requirements, and the tests name the requirement they check. When the project pivoted mid-build from a rendered video to a playable game, the pivot went through the specs first. The retired video specs stay in the repo, marked superseded, as a record.
 
@@ -133,7 +133,7 @@ Kiro (IDE, Web, specs, hooks, steering, workflows), TypeScript, Vite, HTML Canva
 
 - All code was written during the Submission Period, mainly by Kiro. No pre-existing code was carried over. [Confirm.]
 - The SpectreGram screenshots come from the entrant's own Kiroween project.
-- The app icon `assets/icon.png` was made on 2026-11-11 for this project. [Confirm how it was made and that you own the rights.]
+- The app icon `docs/icon.png` was made on 2026-11-11 for this project. [Confirm how it was made and that you own the rights.]
 - No third-party music, trademarks or copyrighted assets appear in the apps or the video.
 
 ---

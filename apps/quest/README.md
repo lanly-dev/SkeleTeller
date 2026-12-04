@@ -6,7 +6,7 @@ shows one scene. Walking the game is touring the project.
 
 **Play it:** https://lanly-dev.github.io/SkeleTeller/spectregram/quest/ (built from `demos/spectregram/storyboard.yml`, currently a demo of SpectreGram).
 
-The spec is in `.kiro/specs/demo-game/` (requirements, design, tasks).
+The spec is in `.kiro/specs/quest/` (requirements, design, tasks).
 
 ## Run it
 
@@ -19,21 +19,21 @@ npm install
 Then, with your storyboard at `demos/<project>/storyboard.yml` (leave out `--demo` while there is only one demo):
 
 ```bash
-npm run dev -w apps/demo-game --demo=<project>      # local server with live reload
-npm run build -w apps/demo-game --demo=<project>    # static site in apps/demo-game/dist/
+npm run dev -w apps/quest --demo=<project>      # local server with live reload
+npm run build -w apps/quest --demo=<project>    # static site in apps/quest/dist/
 ```
 
 To try it with the bundled sample instead:
 
 ```bash
-npm run dev:sample -w apps/demo-game
-npm run build:sample -w apps/demo-game
+npm run dev:sample -w apps/quest
+npm run build:sample -w apps/quest
 ```
 
-Any other storyboard works too. The path is relative to `apps/demo-game/`:
+Any other storyboard works too. The path is relative to `apps/quest/`:
 
 ```bash
-npm run prepare -w apps/demo-game -- ../../skeleton/examples/sample-spooky.yml
+npm run prepare -w apps/quest -- ../../skeleton/examples/taskflow/storyboard-spooky.yml
 ```
 
 Every dev and build run starts with a prepare step. It validates the storyboard
@@ -77,7 +77,7 @@ theme applies, and any invalid value falls back to its default on its own.
 - `avatar`: `explorer`, `robot` or `ghost`.
 - `props`: up to eight of `plant`, `lamp`, `crate`, `sign`, `bookshelf`, `banner`.
 
-Compare `skeleton/examples/sample-project.yml` with `sample-spooky.yml`: the scenes
+Compare `skeleton/examples/taskflow/storyboard.yml` with `storyboard-spooky.yml`: the scenes
 are the same, only the theme differs, and the two builds look different with no
 code change.
 

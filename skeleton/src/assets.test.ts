@@ -113,7 +113,7 @@ describe('loadStoryboard', () => {
   });
 
   it('loads the checked-in sample with its assets', () => {
-    const r = loadStoryboard(path.resolve(__dirname, '../examples/sample-project.yml'));
+    const r = loadStoryboard(path.resolve(__dirname, '../examples/taskflow/storyboard.yml'));
     expect(r.ok).toBe(true);
   });
 });

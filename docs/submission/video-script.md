@@ -49,12 +49,12 @@ Record each shot as its own clip. The voice-over is written to be read at a calm
 - **Voice-over:** "Step two: read the draft and trim it. It's one plain YAML file: seven scenes, the captions, numbered callouts on each screenshot, and a theme that picks the character and the look."
 
 ### Shot 6: Step 3, the Kiro layer (1:28–1:40)
-- **On screen:** the `.kiro/` folder in Kiro. Click `specs/demo-game/requirements.md`, then `hooks/validate-storyboard.json`, then `steering/storyboard-drafting.md`, about 3 seconds each. Then save the storyboard and show the hook's validation passing.
+- **On screen:** the `.kiro/` folder in Kiro. Click `specs/quest/requirements.md`, then `hooks/validate-storyboard.json`, then `steering/storyboard-drafting.md`, about 3 seconds each. Then save the storyboard and show the hook's validation passing.
 - **Text:** `Specs, hooks and steering in /.kiro`
 - **Voice-over:** "The whole thing was built spec-first in Kiro. A hook validates the storyboard every time you save, and a steering doc teaches Kiro how to write one."
 
 ### Shot 7: Step 4, build (1:40–1:48)
-- **On screen:** terminal. Paste `npm run build -w apps/demo-game` and `npm run build -w apps/slide-walkthrough`. Jump-cut to both builds finished.
+- **On screen:** terminal. Paste `npm run build -w apps/quest` and `npm run build -w apps/storybook`. Jump-cut to both builds finished.
 - **Text:** `Step 3: build. Both apps, no app code.`
 - **Voice-over:** "Step three: build. Both apps come out of the same file, and you never touch app code."
 

@@ -13,7 +13,7 @@ browser's own speech.
 
 **Read it:** https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/ (built from `demos/spectregram/storyboard.yml`, currently a demo of SpectreGram).
 
-The spec is in `.kiro/specs/slide-walkthrough/` (requirements, design, tasks).
+The spec is in `.kiro/specs/storybook/` (requirements, design, tasks).
 
 ## Run it
 
@@ -26,15 +26,15 @@ npm install
 Then, with your storyboard at `demos/<project>/storyboard.yml` (leave out `--demo` while there is only one demo):
 
 ```bash
-npm run dev -w apps/slide-walkthrough --demo=<project>      # local server with live reload
-npm run build -w apps/slide-walkthrough --demo=<project>    # static site in apps/slide-walkthrough/dist/
+npm run dev -w apps/storybook --demo=<project>      # local server with live reload
+npm run build -w apps/storybook --demo=<project>    # static site in apps/storybook/dist/
 ```
 
 With the bundled sample instead:
 
 ```bash
-npm run dev:sample -w apps/slide-walkthrough
-npm run build:sample -w apps/slide-walkthrough
+npm run dev:sample -w apps/storybook
+npm run build:sample -w apps/storybook
 ```
 
 Every dev and build run starts with the same prepare step as the game, from

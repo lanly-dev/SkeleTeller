@@ -33,13 +33,13 @@ Thumbs.db
 desktop.ini
 
 # Build outputs
-apps/demo-game/dist/
-apps/demo-game/src/generated/
-apps/demo-game/public/
-apps/slide-walkthrough/dist/
-apps/slide-walkthrough/src/generated/
-apps/slide-walkthrough/public/
-apps/slide-walkthrough/build/
+apps/quest/dist/
+apps/quest/src/generated/
+apps/quest/public/
+apps/storybook/dist/
+apps/storybook/src/generated/
+apps/storybook/public/
+apps/storybook/build/
 
 # Local secrets (the apps need none; this is a safety net)
 .env

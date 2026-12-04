@@ -5,7 +5,7 @@ import { loadStoryboard } from '../../../skeleton/src/load';
 import { resolveTheme } from './theme';
 import { layoutWorld } from './world';
 
-const examples = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../skeleton/examples');
+const examples = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../skeleton/examples/taskflow');
 
 function load(name: string) {
   const r = loadStoryboard(path.join(examples, name));
@@ -15,8 +15,8 @@ function load(name: string) {
 
 // T10: two storyboards that differ only in their theme give the same world in a different look.
 describe('reskin by storyboard data alone', () => {
-  const clean = load('sample-project.yml');
-  const spooky = load('sample-spooky.yml');
+  const clean = load('storyboard.yml');
+  const spooky = load('storyboard-spooky.yml');
 
   it('both example storyboards validate with their assets', () => {
     expect(clean.scenes.length).toBe(spooky.scenes.length);

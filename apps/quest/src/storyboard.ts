@@ -7,7 +7,7 @@ const found = import.meta.glob<Storyboard>('./generated/storyboard.json', { eage
 const loaded = Object.values(found)[0];
 
 if (!loaded) {
-  throw new Error('No prepared storyboard. Run "npm run dev" or "npm run build" in apps/demo-game, which prepare it first.');
+  throw new Error('No prepared storyboard. Run "npm run dev" or "npm run build" in apps/quest, which prepare it first.');
 }
 
 /** The validated storyboard written by scripts/prepare.ts. */

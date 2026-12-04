@@ -5,7 +5,7 @@ import type { Storyboard } from '../../../skeleton/src/types';
 import { isNearStation } from './game';
 import { layoutWorld, WALK_BOUNDS, DOORWAY, WORLD_HEIGHT, WORLD_WIDTH } from './world';
 
-const sample = yaml.load(fs.readFileSync(new URL('../../../skeleton/examples/sample-project.yml', import.meta.url), 'utf8')) as Storyboard;
+const sample = yaml.load(fs.readFileSync(new URL('../../../skeleton/examples/taskflow/storyboard.yml', import.meta.url), 'utf8')) as Storyboard;
 
 describe('layoutWorld', () => {
   const areas = layoutWorld(sample);

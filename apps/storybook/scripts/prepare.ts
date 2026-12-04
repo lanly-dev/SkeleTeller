@@ -24,7 +24,7 @@ function pickStoryboard(arg: string | undefined): string {
 // npm runs a workspace's `prepare` script during `npm install` and `npm ci`. Do nothing then,
 // since a storyboard is only needed for dev and build, which run this script explicitly.
 if (['install', 'ci'].includes(process.env.npm_command ?? '')) {
-  console.log('Skipping slide-walkthrough prepare during npm install.');
+  console.log('Skipping storybook prepare during npm install.');
   process.exit(0);
 }
 

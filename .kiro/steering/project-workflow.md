@@ -13,11 +13,11 @@ guide that must not contradict it.
 
 A skeleton that turns one storyboard (YAML) into two apps:
 
-- **App A, SkeleTeller Quest** (`apps/demo-game/`): a playable browser game. Scenes become areas.
-- **App B, SkeleTeller Storybook** (`apps/slide-walkthrough/`): an interactive slide walkthrough.
+- **App A, SkeleTeller Quest** (`apps/quest/`): a playable browser game. Scenes become areas.
+- **App B, SkeleTeller Storybook** (`apps/storybook/`): an interactive slide walkthrough.
 
 App A used to be a rendered demo video. That was retired on 2026-11-18. Do not
-implement anything under `.kiro/specs/demo-video/`, `.kiro/specs/demo-video-app.md` or `.kiro/specs/slide-walkthrough-app.md`.
+implement anything under `.kiro/specs/_retired/demo-video/`, `.kiro/specs/_retired/demo-video-app.md` or `.kiro/specs/_retired/slide-walkthrough-app.md`.
 
 ## Specs come first
 
@@ -25,8 +25,8 @@ Every part has a folder in `.kiro/specs/` with `requirements.md`, `design.md` an
 
 - `storyboard-schema`: the contract and validator
 - `storyboard-intake`: drafting a storyboard from a project source
-- `demo-game`: App A
-- `slide-walkthrough`: App B
+- `quest`: App A
+- `storybook`: App B
 
 Rules:
 - Write or update the spec and commit it before the code it covers.

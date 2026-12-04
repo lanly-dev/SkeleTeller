@@ -19,7 +19,7 @@ Point Kiro at any project and get two demos from one storyboard file: a game you
 
 ## 3. Thumbnail
 
-Upload `assets/icon.png` (3:2 crop works best), or a screenshot of the game with the ghost at a station.
+Upload `docs/icon.png` (3:2 crop works best), or a screenshot of the game with the ghost at a station.
 
 ---
 
@@ -171,7 +171,7 @@ KIRO IDE vs WEB
 - Kiro Web built the first half of the game overnight in autonomous mode from one prompt pointing at AGENTS.md and the task list. It asked no questions, made one commit per task and opened a pull request. The difference: the IDE suited work that needed eyes on the screen; Web suited well-specified tasks that could run unattended.
 
 SPEC-DRIVEN DEVELOPMENT
-Four specs in .kiro/specs/ (storyboard-schema, storyboard-intake, demo-game, slide-walkthrough), each with requirements.md, design.md and tasks.md. Each spec change was committed before the code that implements it, and tests name the requirement they check. When the project pivoted from a rendered video to a playable game, the pivot went through the specs first; the retired video specs stay in the repo marked superseded.
+Four specs in .kiro/specs/ (storyboard-schema, storyboard-intake, quest, storybook), each with requirements.md, design.md and tasks.md. Each spec change was committed before the code that implements it, and tests name the requirement they check. When the project pivoted from a rendered video to a playable game, the pivot went through the specs first; the retired video specs stay in the repo marked superseded.
 Compared with vibe coding: specs let work be handed off (Kiro Web built a whole batch overnight because "done" was already written down), made changing direction safe, and held the scope when new ideas came up. [Add a sentence in your own words.]
 
 STEERING
@@ -194,7 +194,7 @@ Kiro CLI, MCP, Powers, custom agents and property-based testing.
 ### Pre-existing code or work disclosure
 
 ```
-All code was written during the Submission Period, mainly by Kiro. No pre-existing code was carried over. The SpectreGram screenshots come from my own Kiroween 2026 project. [Confirm, and say how the app icon assets/icon.png was made.]
+All code was written during the Submission Period, mainly by Kiro. No pre-existing code was carried over. The SpectreGram screenshots come from my own Kiroween 2026 project. [Confirm, and say how the app icon docs/icon.png was made.]
 ```
 
 ### Blog post URL

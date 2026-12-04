@@ -12,8 +12,8 @@ skeleton/
   schema/storyboard.schema.json   the storyboard contract (JSON Schema)
   src/                            shared validator, loader, CLI, tests (TypeScript)
   scene-types/README.md           what each scene type needs and how it appears
-  examples/sample-project.yml     a complete sample storyboard
-  examples/assets/                placeholder captures used by the sample
+  examples/taskflow/storyboard.yml  a complete sample storyboard
+  examples/taskflow/assets/        placeholder captures used by the sample
 ```
 
 ## Make a demo of your project
@@ -63,8 +63,8 @@ through a hook.
 Both apps read `demos/<project>/` only. Each app's README has the dev server and sample commands:
 
 ```bash
-npm run build -w apps/demo-game --demo=<project>          # SkeleTeller Quest
-npm run build -w apps/slide-walkthrough --demo=<project>  # SkeleTeller Storybook
+npm run build -w apps/quest --demo=<project>          # SkeleTeller Quest
+npm run build -w apps/storybook --demo=<project>  # SkeleTeller Storybook
 ```
 
 Change the storyboard and rebuild to update both. No app code is edited per project.

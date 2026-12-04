@@ -5,13 +5,13 @@ import { loadStoryboard } from '../../../skeleton/src/load';
 import type { Storyboard } from '../../../skeleton/src/types';
 import { buildSlides, safeHttpUrl } from './slides';
 
-const examples = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../skeleton/examples');
+const examples = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../skeleton/examples/taskflow');
 function load(name: string): Storyboard {
   const r = loadStoryboard(path.join(examples, name));
   if (!r.ok) throw new Error(JSON.stringify(r.errors));
   return r.storyboard;
 }
-const sample = load('sample-project.yml');
+const sample = load('storyboard.yml');
 
 describe('buildSlides', () => {
   const slides = buildSlides(sample);

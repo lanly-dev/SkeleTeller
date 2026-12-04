@@ -4,14 +4,14 @@ Two separate applications built on the same bones. Each one reads the same
 storyboard (`demos/<project>/storyboard.yml`), checks it with the shared validator in
 `skeleton/`, and tells the story its own way.
 
-| | [SkeleTeller Quest](demo-game/) | [SkeleTeller Storybook](slide-walkthrough/) |
+| | [SkeleTeller Quest](quest/) | [SkeleTeller Storybook](storybook/) |
 |---|---|---|
-| Folder | `apps/demo-game/` | `apps/slide-walkthrough/` |
+| Folder | `apps/quest/` | `apps/storybook/` |
 | What it is | A small walk-around browser game | An illustrated storybook of slides |
 | How you use it | Walk a character through one area per scene and open each screen | Turn the pages and tap hotspots and pictures |
 | Drawn with | Canvas 2D | HTML and SVG |
 | Live | https://lanly-dev.github.io/SkeleTeller/spectregram/quest/ | https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/ |
-| Spec | `.kiro/specs/demo-game/` | `.kiro/specs/slide-walkthrough/` |
+| Spec | `.kiro/specs/quest/` | `.kiro/specs/storybook/` |
 
 ## What they share
 
@@ -33,11 +33,11 @@ npm install
 Then, with your storyboard at `demos/<project>/storyboard.yml` (leave out `--demo` while there is only one demo):
 
 ```bash
-npm run dev -w apps/demo-game --demo=<project>            # game, local server
-npm run dev -w apps/slide-walkthrough --demo=<project>    # storybook, local server
+npm run dev -w apps/quest --demo=<project>            # game, local server
+npm run dev -w apps/storybook --demo=<project>    # storybook, local server
 
-npm run build -w apps/demo-game --demo=<project>          # static site in apps/demo-game/dist/
-npm run build -w apps/slide-walkthrough --demo=<project>  # static site in apps/slide-walkthrough/dist/
+npm run build -w apps/quest --demo=<project>          # static site in apps/quest/dist/
+npm run build -w apps/storybook --demo=<project>  # static site in apps/storybook/dist/
 ```
 
 Use `dev:sample` or `build:sample` instead to try either app with the sample

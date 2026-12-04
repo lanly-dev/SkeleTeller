@@ -7,7 +7,7 @@ import type { Issue } from './types';
 
 /** Storyboards checked when no file is given, relative to the current folder: the sample and every demo. */
 export function defaultTargets(root: string = process.cwd()): string[] {
-  return ['skeleton/examples/sample-project.yml', ...listDemos(root).map(demoStoryboard)];
+  return ['skeleton/examples/taskflow/storyboard.yml', ...listDemos(root).map(demoStoryboard)];
 }
 
 function format(issue: Issue): string {

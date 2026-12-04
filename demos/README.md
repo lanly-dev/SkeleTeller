@@ -22,11 +22,11 @@ Ask Kiro to draft a storyboard from your project's folder or GitHub URL into
 
 ```bash
 npm run validate -- demos/<project>/storyboard.yml
-npm run dev -w apps/demo-game --demo=<project>
-npm run dev -w apps/slide-walkthrough --demo=<project>
+npm run dev -w apps/quest --demo=<project>
+npm run dev -w apps/storybook --demo=<project>
 ```
 
 When only one demo exists, `--demo` can be left out. Pushing to `main` publishes
 every demo at `/<project>/quest/` and `/<project>/storybook/`.
 
-For a minimal working example, see `skeleton/examples/sample-project.yml`.
+For a minimal working example, see `skeleton/examples/taskflow/storyboard.yml`.

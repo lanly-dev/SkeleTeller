@@ -24,7 +24,7 @@ function pickStoryboard(arg: string | undefined): string {
 // npm runs a workspace's `prepare` script during `npm install` and `npm ci`. Do nothing then,
 // since a storyboard is only needed for dev and build, which run this script explicitly.
 if (['install', 'ci'].includes(process.env.npm_command ?? '')) {
-  console.log('Skipping demo-game prepare during npm install.');
+  console.log('Skipping quest prepare during npm install.');
   process.exit(0);
 }
 

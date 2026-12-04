@@ -91,7 +91,7 @@ Leave out what you cannot justify. The apps fall back to a default.
 
 ## Example
 
-See `skeleton/examples/sample-project.yml` for a complete storyboard that passes validation.
+See `skeleton/examples/taskflow/storyboard.yml` for a complete storyboard that passes validation.
 
 ## Common mistakes
 

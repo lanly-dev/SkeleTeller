@@ -11,7 +11,7 @@ import { DOORWAY, layoutWorld, WALK_BOUNDS, WORLD_WIDTH } from './world';
 const MOODS = ['cozy', 'neon', 'spooky', 'clean'] as const;
 const PROPS = ['plant', 'lamp', 'crate', 'sign', 'bookshelf', 'banner'] as const;
 const ALL_KINDS = Object.keys(SIZE) as SceneryKind[];
-const sample = yaml.load(fs.readFileSync(new URL('../../../skeleton/examples/sample-project.yml', import.meta.url), 'utf8')) as Storyboard;
+const sample = yaml.load(fs.readFileSync(new URL('../../../skeleton/examples/taskflow/storyboard.yml', import.meta.url), 'utf8')) as Storyboard;
 
 /** Box an object covers, from its base and drawn size. */
 function box(kind: SceneryKind, x: number, y: number) {

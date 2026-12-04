@@ -132,4 +132,4 @@ write.
 npm run validate -- path/to/storyboard.yml
 ```
 
-See `examples/sample-project.yml` for a full example.
+See `examples/taskflow/storyboard.yml` for a full example.
