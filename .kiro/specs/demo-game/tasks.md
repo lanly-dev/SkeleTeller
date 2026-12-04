@@ -14,7 +14,7 @@
 - **Done:** `npm run dev` shows a blank canvas page and `npm run build` is green.
 
 ## T1 — `scripts/prepare.ts`
-- Read storyboard path (default `demo/storyboard.yml`) and call the shared
+- Read storyboard path (default the demo named with `--demo=<name>`, or the only one in `demos/`) and call the shared
   `prepareStoryboard` from `skeleton/src/prepare.ts` (see `slide-walkthrough`
   design and its task T1, which adds it). It validates, enforces asset containment,
   writes generated JSON and copies assets.

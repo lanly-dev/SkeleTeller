@@ -8,13 +8,13 @@
 ## Overview
 
 A static single-page game. At build time a prepare script validates
-`demo/storyboard.yml`, writes the parsed result as JSON, and copies the captures
+`demos/<project>/storyboard.yml`, writes the parsed result as JSON, and copies the captures
 next to the build. At runtime a pure layout function turns the storyboard into a
 list of areas. A small loop moves one character, draws the current area from the
 theme on a Canvas 2D, and opens a DOM panel when a station is activated.
 
 ```
-demo/storyboard.yml
+demos/<project>/storyboard.yml
    |  (prepare script: shared validator, path containment check, copy assets)
    v
 generated storyboard.json + assets/
@@ -140,7 +140,7 @@ scene caption.
 
 ### Prepare script (`scripts/prepare.ts`)
 
-1. Read the storyboard path from an argument, default `demo/storyboard.yml`.
+1. Read the storyboard path from an argument, default the demo named with `--demo=<name>`, or the only one in `demos/`.
 2. Validate with the shared validator. A failure prints scene number and message
    and exits non-zero. A missing asset is a failure.
 3. Resolve every asset path against the storyboard folder and reject any that

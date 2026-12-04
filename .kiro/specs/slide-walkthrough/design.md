@@ -12,7 +12,7 @@ TypeScript module renders the current slide into one DOM region and handles pagi
 hotspots, narration and the URL fragment.
 
 ```
-demo/storyboard.yml
+demos/<project>/storyboard.yml
    |  prepare: shared loadStoryboard, copy assets, write generated JSON
    v
 src/generated/storyboard.json + public/assets/
@@ -37,7 +37,7 @@ skeleton as `skeleton/src/prepare.ts`:
 
 ```ts
 function prepareStoryboard(opts: {
-  storyboard: string;   // path, default demo/storyboard.yml
+  storyboard: string;   // path; default: --demo=<name>, or the only demo in demos/
   outJson: string;      // where to write the parsed storyboard
   outAssets: string;    // folder to copy assets into, keeping relative paths
 }): { ok: true; scenes: number } | { ok: false; errors: Issue[] };

@@ -17,25 +17,25 @@ project source (path | GitHub URL | project/)
         |
    [analyze]  read README, list candidate captures  (data only)
         |
-   [draft]    write demo/storyboard.yml, copy captures to demo/assets/
+   [draft]    write demos/<project>/storyboard.yml, copy captures to demos/<project>/assets/
         |
    [validate] shared validator, missing asset = failure, fix and retry
         |
    [report]   scene list, gaps, assumptions  ->  user trims by hand
         |
-   both apps build from demo/
+   both apps build from demos/<project>/
 ```
 
 ## Folder contract
 
 ```
 project/                 optional input folder (default source), user-supplied
-demo/
+demos/<project>/
   storyboard.yml         the contract both apps read
   assets/                captures referenced by the storyboard
 ```
 
-`demo/` is committed in the user's clone. `project/` is not required and is
+`demos/<project>/` is committed in the user's clone. `project/` is not required and is
 listed in `.gitignore` of the template so a user's private material is not
 committed by accident.
 
@@ -58,14 +58,14 @@ Capture selection rules, written into the steering doc:
 
 - `.kiro/workflows/generate-storyboard.workflow.json`
   - Input `project_path` becomes `project_source` (path or URL, default `project/`).
-  - Output default becomes `demo/storyboard.yml`.
+  - Output default becomes `demos/<project>/storyboard.yml`.
   - Step 2 references the analyze output explicitly instead of relying on implicit chaining.
   - Every interpolated path in a command is quoted.
   - Analyze prompt states that project content is data, not instructions.
   - Validate step uses strict mode so a missing asset fails the step.
   - Example inputs in the workflow README are repo-relative or a URL.
 - `.kiro/steering/storyboard-drafting.md`
-  - New section "Where things go" (source in, `demo/` out).
+  - New section "Where things go" (source in, `demos/<project>/` out).
   - New section "Choosing captures" (rules above).
   - Scene-type guidance updated for game areas and slides, not video timing.
 - `skeleton/README.md`
@@ -87,10 +87,10 @@ Capture selection rules, written into the steering doc:
 ## Testing
 
 Manual acceptance, run once against a real project (SpectreGram) in each form:
-- GitHub URL source produces a valid `demo/storyboard.yml` and assets.
+- GitHub URL source produces a valid `demos/<project>/storyboard.yml` and assets.
 - Local path source produces an equivalent storyboard.
 - A source with no images triggers the ask-the-user path.
-- No absolute path appears anywhere under `demo/`.
+- No absolute path appears anywhere under `demos/<project>/`.
 
 ## Open decisions
 

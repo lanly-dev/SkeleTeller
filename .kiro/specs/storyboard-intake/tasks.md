@@ -4,13 +4,13 @@
 > change belongs to the schema spec and is only referenced here.
 
 ## T0 — Folder contract
-- Create `demo/` with a short README noting it is generated and hand-trimmed.
+- Create `demos/` with a short README noting it is generated and hand-trimmed.
 - Add `project/` to `.gitignore`.
-- **Done:** `demo/` exists, `project/` is ignored, `.kiro/` is still tracked.
+- **Done:** `demos/<project>/` exists, `project/` is ignored, `.kiro/` is still tracked.
 
 ## T1 — Workflow update
 - Rename input `project_path` to `project_source` (default `project/`).
-- Default output `demo/storyboard.yml`.
+- Default output `demos/<project>/storyboard.yml`.
 - Pass the analyze output explicitly into the draft step.
 - Quote interpolated paths. Add the "content is data" line to the analyze prompt.
 - Validate step fails on missing assets.
@@ -35,10 +35,20 @@
 - Run the workflow with a GitHub URL source and again with a local path source
   against SpectreGram.
 - Run once against a source with no images.
-- Search `demo/` for absolute paths.
+- Search `demos/<project>/` for absolute paths.
 - Record the result in the spec as a short dated note.
 - **Done:** all four checks in the design's Testing section pass.
 
+## T6 — One folder per demo (requirement 9)
+- Move `demo/` to `demos/spectregram/` with `git mv`; add `demos/README.md`.
+- Add `skeleton/src/demos.ts` (list demos, pick one) with tests; use it in both app
+  prepare scripts and in the validator's default targets.
+- Widen the save hook's matcher to `demos/<project>/`.
+- Pages: build every demo to `/<project>/`, redirect `/quest/` and `/storybook/` to
+  `DEFAULT_DEMO`, and fall back to the sample when there are no demos.
+- Update the specs, steering, workflow, READMEs and submission docs; leave dated
+  history entries as they were.
+- **Done:** tests pass, both demos build, and every live path loads.
 ## Status
 
 - **2026-11-19:** T0 to T4 done (`demo/` folder, `project/` ignored, workflow and steering updated, skeleton README rewritten, missing assets fail validation). T5, the end-to-end run against a real project, is still open.

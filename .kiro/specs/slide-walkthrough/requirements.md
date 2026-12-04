@@ -6,7 +6,7 @@
 > paging, hotspots and progress only, and no live embedding of the demoed project.
 
 Feature: a static, storybook-style slide walkthrough generated from
-`demo/storyboard.yml`. The viewer pages through one slide per scene at their own
+`demos/<project>/storyboard.yml`. The viewer pages through one slide per scene at their own
 pace and clicks hotspots to reveal explanations.
 
 ## 1. One slide per scene
@@ -60,7 +60,7 @@ pace and clicks hotspots to reveal explanations.
   walkthroughs with no code edited.
 
 ## 8. Build and run
-- **Requirement:** One command builds static files from `demo/storyboard.yml`,
+- **Requirement:** One command builds static files from `demos/<project>/storyboard.yml`,
   validating it with the shared validator first. A dev command serves it locally.
   A different storyboard path can be passed in.
 - **Acceptance:** The build fails with scene numbers on an invalid storyboard or a
@@ -204,7 +204,7 @@ Run on 2026-11-20 in the Kiro IDE, against `vite preview` with headless Edge (Ch
 ## Acceptance record, storybook pages (13 to 22)
 
 Run on 2026-11-21 in headless Edge against `vite preview`, with real mouse events for
-every click. Fixtures: `demo/storyboard.yml` (spooky, ghost), the TaskFlow sample
+every click. Fixtures: `demos/spectregram/storyboard.yml` (spooky, ghost), the TaskFlow sample
 (clean, explorer), and two copies of it outside the repo themed cozy and neon.
 
 | # | Requirement | Result |

@@ -5,7 +5,7 @@
 > stack were approved in session on 2026-11-19. Scope caps in `AGENTS.md` bind
 > this spec: one fixed 2D walk-around engine, walk and interact only.
 
-Feature: a playable browser game generated from `demo/storyboard.yml`. A
+Feature: a playable browser game generated from `demos/<project>/storyboard.yml`. A
 character walks through a chain of areas themed on the target project. Each
 storyboard scene is one area, and interacting with its station shows that
 scene's capture, caption and narration.
@@ -66,7 +66,7 @@ scene's capture, caption and narration.
   rather than breaking the game.
 
 ## 8. Build and run
-- **Requirement:** One command builds the game from `demo/storyboard.yml`. A dev
+- **Requirement:** One command builds the game from `demos/<project>/storyboard.yml`. A dev
   command serves it locally. The build output is static files.
 - **Acceptance:** Running the build with the sample storyboard produces a folder
   that works when served by any static host and when opened through the dev server.
@@ -163,7 +163,7 @@ Run on 2026-11-20 in the Kiro IDE. Browser checks used headless Edge (Chromium) 
 Run on 2026-11-26 in headless Edge with real key and mouse events. This machine
 reports reduced motion by default, so the normal-motion run forced
 `prefers-reduced-motion: no-preference` and a second run checked reduced motion.
-Fixtures: `demo/storyboard.yml` (spooky, ghost), the TaskFlow sample (clean,
+Fixtures: `demos/spectregram/storyboard.yml` (spooky, ghost), the TaskFlow sample (clean,
 explorer), and cozy and neon copies of it outside the repo.
 
 | # | Requirement | Result |

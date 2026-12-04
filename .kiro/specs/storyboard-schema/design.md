@@ -94,7 +94,7 @@ function loadStoryboard(file: string): { storyboard: Storyboard } | { errors: Is
 `node skeleton/src/cli.ts <storyboard>` (run through `tsx`) prints one line per
 issue, then a summary with project name and scene count. With no file given it
 checks the default targets that exist: `skeleton/examples/sample-project.yml` and
-`demo/storyboard.yml`. Hooks rely on this, so they never need the saved file's path. Exit code is zero only
+every `demos/<project>/storyboard.yml`. Hooks rely on this, so they never need the saved file's path. Exit code is zero only
 when there are no errors. It exposes the root script `npm run validate -- <file>`.
 
 ## Defaults
@@ -119,7 +119,7 @@ what an absent theme means.
 ## Hooks and automation changes
 
 - Replace `validate-storyboard` with a hook that runs `npm run validate` on
-  save, scoped to `demo/` and `skeleton/examples/`. It calls a Node command, so
+  save, scoped to `demos/<project>/` and `skeleton/examples/`. It calls a Node command, so
   it does not depend on shell syntax.
 - Replace `test-on-schema-change` with a hook that runs `npm test` when a file
   under `skeleton/schema/` or `skeleton/src/` is saved.

@@ -123,4 +123,7 @@ Sources: the hackathon overview, the Official Rules, and the Resources tab at ki
 3. First dogfood project: this entry itself, or Skinwalker / SpectreGram first?
 
 ## How we work
+- **No automatic commits or pushes (user rule, 2026-12-04).** Leave every change uncommitted for the user to review. Commit or push only when the user asks for it in that turn.
+- **Demo layout (2026-12-04):** each demoed project is `demos/<project>/` (storyboard + assets); the two apps stay in `apps/demo-game/` and `apps/slide-walkthrough/`. Never make per-project copies of an app folder: that breaks the two-app rule.
+
 Plan → Work → Assess → Compound. Lessons go into this file the moment they are earned; decisions update Open decisions the same session. Start order for the whole Kiroween board is THIS project first (longest pole); within it: skeleton (schema + scene primitives) → Demo Game (proves the game generation) → Slide Walkthrough (proves the second creature) → dogfood on a real project. The pre-pivot order (skeleton → PostMortem → Tarotomb) is superseded.

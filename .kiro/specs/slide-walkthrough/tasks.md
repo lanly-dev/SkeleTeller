@@ -72,7 +72,7 @@
 
 ## T14 — Story voice
 - Update `.kiro/steering/storyboard-drafting.md`; rewrite the SpectreGram narration.
-- **Done:** `npm run validate` passes on `demo/storyboard.yml`.
+- **Done:** `npm run validate` passes on `demos/<project>/storyboard.yml`.
 
 ## T15 — Acceptance for 13 to 17
 - Screenshots of all four moods and three avatars, rerun the earlier acceptance
