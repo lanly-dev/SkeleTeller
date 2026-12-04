@@ -852,7 +852,7 @@ function drawEntryCard(ctx: CanvasRenderingContext2D, frame: Frame, scene: Scene
 }
 
 function drawQuip(ctx: CanvasRenderingContext2D, frame: Frame) {
-  const { living, time, state, theme } = frame;
+  const { living, time, state } = frame;
   if (!living.quip) return;
   const a = fade(time - living.quip.at, 0.12, 2, 0.35);
   if (a <= 0) return;

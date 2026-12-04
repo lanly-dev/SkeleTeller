@@ -1,16 +1,3 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-ENV/
-build/
-dist/
-*.egg-info/
-
 # Node
 node_modules/
 npm-debug.log*
@@ -39,12 +26,11 @@ apps/quest/public/
 apps/storybook/dist/
 apps/storybook/src/generated/
 apps/storybook/public/
-apps/storybook/build/
 
 # Local secrets (the apps need none; this is a safety net)
 .env
 .env.*
-# Local copy of the Pages site, from running the deploy steps by hand
+# The Pages deploy builds into _site/ (npm run build:site -- _site)
 _site/
 # Local site built by npm run build:site, one folder per demoed project
 sites/
