@@ -130,8 +130,11 @@ Upload in this order. All are 1500×1000 (3:2) and in `docs/submission/screensho
 4. `3-storybook-cover.png`: the Storybook cover.
 5. `4-storybook-hotspot.png`: a Storybook spread with a hotspot note showing.
 6. `interactionkit/4-storybook-hotspot.png`: the same app on Kiro InteractionKit, in its own colours.
-7. [Take yourself] `demos/spectregram/storyboard.yml` open in Kiro.
-8. [Take yourself] the `.kiro/` folder in Kiro with a spec open.
+7. `6-storyboard-yml.png`: the SpectreGram storyboard (theme block and first scenes), the one file both apps are built from.
+8. `7-kiro-folder.png`: the `/.kiro` folder at the repo root (hooks, specs, steering, workflows).
+9. `8-kiro-spec.png`: the Quest spec's requirements, with the `.kiro/specs/` tree open beside it.
+
+These three are taken on GitHub. If you can, replace 7 or 9 with the same file open in the Kiro IDE, since judges look for Kiro on screen.
 
 ---
 
