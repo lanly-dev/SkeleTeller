@@ -1,8 +1,4 @@
-# SkeleTeller
-
-<p align="center">
-  <img src="docs/icon.png" width="180" alt="SkeleTeller — a skeleton wizard conjuring a demo video from an open storybook">
-</p>
+# <img src="docs/icon.png" width="56" align="center" alt="SkeleTeller icon: a skeleton wizard with an open storybook"> SkeleTeller
 
 **A Kiroween 2026 Skeleton Crew Entry**
 
