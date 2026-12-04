@@ -97,7 +97,7 @@ Status as of 2026-12-04:
 - [x] Editing the storyboard (text, scene order) changes both outputs on rebuild. (Seen when the callouts of both demos were trimmed: each edit showed in both apps after a rebuild.)
 - [x] A demo for a sample project can be produced by following the skeleton README alone. (The intake workflow follows the same steps.)
 - [x] Both apps run from their own folders and from public URLs, and share visibly the same storyboard and scene types. (`/<project>/quest/` and `/<project>/storybook/` on GitHub Pages.)
-- [ ] Dogfood: a real demo for another entry (done: SpectreGram, plus Kiro InteractionKit), and the submission video is a screen recording of the game and the walkthrough (tick once the video is public on YouTube).
+- [x] Dogfood: a real demo for another entry (SpectreGram, plus Kiro InteractionKit), and the submission video is a screen recording of the game and the walkthrough (https://www.youtube.com/watch?v=-nDpdWVhT7Y).
 
 ## Scope caps
 

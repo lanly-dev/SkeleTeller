@@ -15,6 +15,8 @@ SkeleTeller tells a project's story from its bones — the storyboard. Write one
 
 **Start here:** https://lanly-dev.github.io/SkeleTeller/ (no login, works on desktop and phone)
 
+**Demo video:** https://www.youtube.com/watch?v=-nDpdWVhT7Y · **Devpost:** https://devpost.com/software/skeleteller
+
 The two apps, each shown with two sample projects:
 
 | Sample project | SkeleTeller Quest | SkeleTeller Storybook |

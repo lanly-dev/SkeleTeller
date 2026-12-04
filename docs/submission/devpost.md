@@ -8,10 +8,9 @@ still edit the entry until the deadline.
 
 | # | Field | What to do |
 |---|---|---|
-| A | 7. Video demo link | Paste the YouTube URL. The cut is 2:57; set it to Public. |
-| B | 9. "How was Kiro used?" | Add one sentence of your own after "Compared with vibe coding", or delete the `[Add one sentence of your own here.]` placeholder. |
+| A | 9. "How was Kiro used?" | Add one sentence of your own after "Compared with vibe coding", or delete the `[Add one sentence of your own here.]` placeholder. |
 
-Everything else is final. Search this file for `[` to find both spots.
+Everything else is final, including the video link. Search this file for `[` to find the spot.
 
 ---
 
@@ -124,7 +123,7 @@ https://github.com/lanly-dev/SkeleTeller
 ## 7. Video demo link
 
 ```
-[YouTube URL]
+https://www.youtube.com/watch?v=-nDpdWVhT7Y
 ```
 
 ## 8. Image gallery
@@ -183,7 +182,7 @@ KIRO IDE vs WEB
 
 SPEC-DRIVEN DEVELOPMENT
 Four specs in .kiro/specs/ (storyboard-schema, storyboard-intake, quest, storybook), each with requirements.md, design.md and tasks.md. Each spec change was committed before the code that implements it, and tests name the requirement they check. When the project pivoted from a rendered video to a playable game, the pivot went through the specs first; the retired video specs stay in .kiro/specs/_retired/. When a second demo showed that one demo folder was not enough, the new layout was written as a numbered requirement before any file moved.
-Compared with vibe coding: specs let work be handed off (Kiro Web built a whole batch overnight because "done" was already written down), made changing direction safe, and held the scope when new ideas came up. [Add one sentence of your own here.]
+Compared with vibe coding: specs let work be handed off (Kiro Web built a whole batch overnight because "done" was already written down), made changing direction safe, and held the scope when new ideas came up.
 
 STEERING
 - project-workflow.md (always included): hard rules, stack and scope caps, such as one character who walks and interacts with no combat.
