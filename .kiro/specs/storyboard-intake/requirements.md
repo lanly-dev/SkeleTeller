@@ -76,6 +76,9 @@ captures into `demos/<project>/assets/`. Both apps build from `demos/<project>/`
 - **Requirement:** Pages publishes every demo at `/<project>/quest/` and
   `/<project>/storybook/`. The original `/quest/` and `/storybook/` links redirect to
   the default demo, so links already shared keep working.
+- **Requirement (added 2026-12-04):** `npm run build:site` builds every demo into a local,
+  git-ignored `sites/<project>/quest/` and `sites/<project>/storybook/`, plus the landing page and
+  redirects. The Pages deploy runs the same script, so local output matches the live site.
 - **Acceptance:** `demos/spectregram/` and `demos/interactionkit/` both build and load
   at their own paths; `/quest/` lands on SpectreGram; the earlier `demo/` folder is gone,
   with its history kept by a git move.
