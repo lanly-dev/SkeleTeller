@@ -4,7 +4,7 @@ App A of SkeleTeller. It turns a storyboard into a small browser game: one
 character walks through a chain of areas themed on your project, and each area
 shows one scene. Walking the game is touring the project.
 
-**Play it:** https://lanly-dev.github.io/SkeleTeller/quest/ (built from `demo/storyboard.yml`, currently a demo of SpectreGram).
+**Play it:** https://lanly-dev.github.io/SkeleTeller/spectregram/quest/ (built from `demos/spectregram/storyboard.yml`, currently a demo of SpectreGram).
 
 The spec is in `.kiro/specs/demo-game/` (requirements, design, tasks).
 
@@ -16,11 +16,11 @@ From the repository root, once:
 npm install
 ```
 
-Then, with your storyboard at `demo/storyboard.yml`:
+Then, with your storyboard at `demos/<project>/storyboard.yml` (leave out `--demo` while there is only one demo):
 
 ```bash
-npm run dev -w apps/demo-game      # local server with live reload
-npm run build -w apps/demo-game    # static site in apps/demo-game/dist/
+npm run dev -w apps/demo-game --demo=<project>      # local server with live reload
+npm run build -w apps/demo-game --demo=<project>    # static site in apps/demo-game/dist/
 ```
 
 To try it with the bundled sample instead:
@@ -85,8 +85,8 @@ code change.
 
 The build is a static folder with relative paths, so it works from any static host
 and from a subpath. `.github/workflows/pages.yml` publishes it to GitHub Pages at
-`/quest/` on every push to `main`. It builds from `demo/storyboard.yml` when the
-repository has one, and from the sample until then.
+`/<project>/quest/` for every `demos/<project>/storyboard.yml` on each push to `main`, and
+from the sample until there is one.
 
 ## A living world
 

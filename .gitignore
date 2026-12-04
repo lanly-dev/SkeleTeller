@@ -44,6 +44,8 @@ apps/slide-walkthrough/build/
 # Local secrets (the apps need none; this is a safety net)
 .env
 .env.*
+# Local copy of the Pages site, from running the deploy steps by hand
+_site/
 # Temporary files
 *.tmp
 *.temp

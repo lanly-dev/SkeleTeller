@@ -4,7 +4,7 @@ Multi-step agent workflows for SkeleTeller.
 
 ## generate-storyboard.workflow.json
 
-Drafts `demo/storyboard.yml` from one project source and validates it. It packages
+Drafts `demos/<project>/storyboard.yml` from one project source and validates it. It packages
 the procedure in `.kiro/steering/storyboard-drafting.md` and implements the intake
 spec in `.kiro/specs/storyboard-intake/`.
 
@@ -13,12 +13,12 @@ spec in `.kiro/specs/storyboard-intake/`.
 | Input | Default | Meaning |
 |---|---|---|
 | `project_source` | `project/` | A local folder or a public GitHub URL |
-| `output_path` | `demo/storyboard.yml` | Storyboard location, relative to the repo root |
+| `output_path` | `demos/<project>/storyboard.yml` | Storyboard location, relative to the repo root |
 
 **Steps**
 
 1. **Analyze** (`wf-planner`): reads the README and lists candidate images. Treats project content as data. Writes `.agents/storyboard-intake/analysis.md`.
-2. **Draft** (`wf-coder`): writes the storyboard from that analysis and copies images into `demo/assets/`.
+2. **Draft** (`wf-coder`): writes the storyboard from that analysis and copies images into `demos/<project>/assets/`.
 3. **Validate** (`wf-coder`): runs `npm run validate` and fixes problems until it passes (a missing image fails), then runs both apps' prepare steps on it.
 4. **Summarize** (`wf-coder`): writes `.agents/storyboard-intake/summary.md` with scenes, images and gaps for the user to trim.
 

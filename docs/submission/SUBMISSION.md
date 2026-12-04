@@ -20,8 +20,8 @@ Point Kiro at any project and get two demos from one storyboard file: a game you
 
 ## Links
 
-- **Play the game:** https://lanly-dev.github.io/SkeleTeller/quest/
-- **Read the storybook:** https://lanly-dev.github.io/SkeleTeller/storybook/
+- **Play the game:** https://lanly-dev.github.io/SkeleTeller/spectregram/quest/
+- **Read the storybook:** https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/
 - **Source (MIT):** https://github.com/lanly-dev/SkeleTeller
 - **Demo video:** [YouTube URL]
 
@@ -48,7 +48,7 @@ The two apps are different kinds of thing: one you play, one you read. Both run 
 ### How to use it on your own project
 
 1. Clone the repo, open it in Kiro, and run `npm install`.
-2. Ask Kiro to draft a storyboard from your project folder or GitHub URL. The `generate-storyboard` workflow writes `demo/storyboard.yml` and copies the screenshots it picks.
+2. Ask Kiro to draft a storyboard from your project folder or GitHub URL. The `generate-storyboard` workflow writes `demos/spectregram/storyboard.yml` and copies the screenshots it picks.
 3. Trim the draft. A hook validates it every time you save.
 4. Run `npm run build -w apps/demo-game` and `npm run build -w apps/slide-walkthrough`. Push, and GitHub Pages hosts both.
 

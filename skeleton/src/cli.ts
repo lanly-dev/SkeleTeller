@@ -1,11 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { demoStoryboard, listDemos } from './demos';
 import { loadStoryboard } from './load';
 import type { Issue } from './types';
 
-/** Storyboards checked when no file is given, relative to the current folder. */
-export const DEFAULT_TARGETS = ['skeleton/examples/sample-project.yml', 'demo/storyboard.yml'];
+/** Storyboards checked when no file is given, relative to the current folder: the sample and every demo. */
+export function defaultTargets(root: string = process.cwd()): string[] {
+  return ['skeleton/examples/sample-project.yml', ...listDemos(root).map(demoStoryboard)];
+}
 
 function format(issue: Issue): string {
   const where = [issue.scene ? `scene ${issue.scene}` : '', issue.path].filter(Boolean).join(', ');
@@ -28,9 +31,9 @@ export function report(file: string, log: (line: string) => void = console.log):
 
 export function main(args: string[]): number {
   const explicit = args.filter((a) => !a.startsWith('-'));
-  const files = explicit.length ? explicit : DEFAULT_TARGETS.filter((f) => fs.existsSync(f));
+  const files = explicit.length ? explicit : defaultTargets().filter((f) => fs.existsSync(f));
   if (!files.length) {
-    console.log('No storyboard found. Pass a path, for example: npm run validate -- demo/storyboard.yml');
+    console.log('No storyboard found. Pass a path, for example: npm run validate -- demos/my-project/storyboard.yml');
     return 1;
   }
   let ok = true;

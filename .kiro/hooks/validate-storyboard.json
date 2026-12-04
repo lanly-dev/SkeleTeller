@@ -4,8 +4,8 @@
     {
       "name": "Validate Storyboard on Save",
       "trigger": "PostFileSave",
-      "description": "Validate the project's storyboards (sample and demo/) with the shared TypeScript validator when a storyboard is saved",
-      "matcher": "(^|[\\\\/])(demo|skeleton[\\\\/]examples)[\\\\/][^\\\\/]*\\.ya?ml$",
+      "description": "Validate the project's storyboards (the sample and every demos/<project>/storyboard.yml) with the shared TypeScript validator when a storyboard is saved",
+      "matcher": "(^|[\\\\/])(demos[\\\\/][^\\\\/]+|skeleton[\\\\/]examples)[\\\\/][^\\\\/]*\\.ya?ml$",
       "action": {
         "type": "command",
         "command": "npm run --silent validate",

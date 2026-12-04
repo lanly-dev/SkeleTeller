@@ -103,8 +103,8 @@ github-pages
 
 ```
 https://lanly-dev.github.io/SkeleTeller/
-https://lanly-dev.github.io/SkeleTeller/quest/
-https://lanly-dev.github.io/SkeleTeller/storybook/
+https://lanly-dev.github.io/SkeleTeller/spectregram/quest/
+https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/
 https://github.com/lanly-dev/SkeleTeller
 ```
 
@@ -122,7 +122,7 @@ Upload in this order. All are 1500×1000 (3:2) and in `docs/submission/screensho
 3. `2-quest-panel.png`: an open station with numbered callouts.
 4. `3-storybook-cover.png`: the Storybook cover.
 5. `4-storybook-hotspot.png`: a Storybook spread with a hotspot note showing.
-6. [Take yourself] `demo/storyboard.yml` open in Kiro.
+6. [Take yourself] `demos/spectregram/storyboard.yml` open in Kiro.
 7. [Take yourself] the `.kiro/` folder in Kiro with a spec open.
 
 ---

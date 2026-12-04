@@ -11,7 +11,7 @@ game: tap the character or any object and it reacts, the character gives a hint,
 the folded page corners turn the page, and **Read aloud** reads the page using the
 browser's own speech.
 
-**Read it:** https://lanly-dev.github.io/SkeleTeller/storybook/ (built from `demo/storyboard.yml`, currently a demo of SpectreGram).
+**Read it:** https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/ (built from `demos/spectregram/storyboard.yml`, currently a demo of SpectreGram).
 
 The spec is in `.kiro/specs/slide-walkthrough/` (requirements, design, tasks).
 
@@ -23,11 +23,11 @@ From the repository root, once:
 npm install
 ```
 
-Then, with your storyboard at `demo/storyboard.yml`:
+Then, with your storyboard at `demos/<project>/storyboard.yml` (leave out `--demo` while there is only one demo):
 
 ```bash
-npm run dev -w apps/slide-walkthrough      # local server with live reload
-npm run build -w apps/slide-walkthrough    # static site in apps/slide-walkthrough/dist/
+npm run dev -w apps/slide-walkthrough --demo=<project>      # local server with live reload
+npm run build -w apps/slide-walkthrough --demo=<project>    # static site in apps/slide-walkthrough/dist/
 ```
 
 With the bundled sample instead:

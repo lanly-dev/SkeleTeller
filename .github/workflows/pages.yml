@@ -1,14 +1,12 @@
 name: Deploy apps to GitHub Pages
 
-# Builds SkeleTeller Quest and SkeleTeller Storybook from the same
-# storyboard and publishes them side by side:
-#   /            landing page
-#   /quest/      the demo game
-#   /storybook/  the slide walkthrough
+# Builds SkeleTeller Quest and SkeleTeller Storybook for every demo and
+# publishes them side by side:
+#   /                                    landing page
 #   /<name>/quest/ and /<name>/storybook/  one pair per demos/<name>/storyboard.yml
-# The storyboard is demo/storyboard.yml when the repo has one, otherwise the
-# skeleton sample, so the site always shows a working demo.
-
+#   /quest/ and /storybook/              redirect to DEFAULT_DEMO (older links)
+# With no demos yet, the skeleton sample is published as /sample/ instead,
+# so the site always shows a working demo.
 on:
   push:
     branches: [main]
@@ -18,6 +16,10 @@ permissions:
   contents: read
   pages: write
   id-token: write
+
+env:
+  # The demo that /quest/ and /storybook/ redirect to. Falls back to the first demo.
+  DEFAULT_DEMO: spectregram
 
 concurrency:
   group: pages
@@ -43,39 +45,19 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
-      - name: Pick the storyboard
-        id: storyboard
-        run: |
-          if [ -f demo/storyboard.yml ]; then
-            echo "script=build" >> "$GITHUB_OUTPUT"
-            echo "Using demo/storyboard.yml"
-          else
-            echo "script=build:sample" >> "$GITHUB_OUTPUT"
-            echo "No demo/storyboard.yml yet, using the skeleton sample"
-          fi
-
-      - name: Build SkeleTeller Quest
-        run: npm run ${{ steps.storyboard.outputs.script }} -w apps/demo-game
-
-      - name: Build SkeleTeller Storybook
-        run: npm run ${{ steps.storyboard.outputs.script }} -w apps/slide-walkthrough
-
-      - name: Assemble the site
+      - name: Build every demo
         run: |
           mkdir -p _site
-          cp .github/pages/index.html _site/index.html
-          cp -r apps/demo-game/dist _site/quest
-          cp -r apps/slide-walkthrough/dist _site/storybook
-          touch _site/.nojekyll
-
-      # Extra demos: each demos/<name>/storyboard.yml builds the same two apps
-      # again, published at /<name>/quest/ and /<name>/storybook/.
-      - name: Build extra demos
-        run: |
+          demos=""
           for sb in demos/*/storyboard.yml; do
-            [ -f "$sb" ] || continue
-            name=$(basename "$(dirname "$sb")")
-            echo "Building demo: $name"
+            [ -f "$sb" ] && demos="$demos $(basename "$(dirname "$sb")")"
+          done
+          if [ -z "$demos" ]; then
+            echo "No demos yet, publishing the skeleton sample as /sample/"
+          fi
+          for name in ${demos:-sample}; do
+            if [ "$name" = sample ]; then sb=skeleton/examples/sample-project.yml; else sb="demos/$name/storyboard.yml"; fi
+            echo "Building $name from $sb"
             for pair in "demo-game:quest" "slide-walkthrough:storybook"; do
               app=${pair%%:*}; route=${pair##*:}
               npm run prepare -w "apps/$app" -- "../../$sb"
@@ -84,7 +66,20 @@ jobs:
               cp -r "apps/$app/dist" "_site/$name/$route"
             done
           done
+          first=$(echo ${demos:-sample} | cut -d' ' -f1)
+          case " $demos " in *" $DEFAULT_DEMO "*) first=$DEFAULT_DEMO ;; esac
+          echo "first=$first" >> "$GITHUB_ENV"
 
+      - name: Assemble the site
+        run: |
+          cp .github/pages/index.html _site/index.html
+          # Keep the original /quest/ and /storybook/ links working.
+          for route in quest storybook; do
+            mkdir -p "_site/$route"
+            target="../$first/$route/"
+            printf '<!doctype html><meta charset="utf-8"><title>Moved</title><meta http-equiv="refresh" content="0; url=%s"><link rel="canonical" href="%s"><script>location.replace("%s" + location.search + location.hash)</script><a href="%s">Moved here</a>\n' "$target" "$target" "$target" "$target" > "_site/$route/index.html"
+          done
+          touch _site/.nojekyll
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v5

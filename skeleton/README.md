@@ -39,32 +39,32 @@ You can also put the project's README and screenshots in a `project/` folder in
 this repo (git ignores it) and say "Draft a storyboard from `project/`."
 
 Kiro follows `.kiro/steering/storyboard-drafting.md`. It reads the README, picks
-real UI screenshots, writes `demo/storyboard.yml`, copies the screenshots into
-`demo/assets/`, and validates the result. It asks you when it cannot find enough
+real UI screenshots, writes `demos/<project>/storyboard.yml`, copies the screenshots into
+`demos/<project>/assets/`, and validates the result. It asks you when it cannot find enough
 screenshots. The same steps are packaged as the workflow in
 `.kiro/workflows/generate-storyboard.workflow.json`.
 
 ### 3. Trim the draft
 
-Open `demo/storyboard.yml` and edit it by hand: shorten captions, reorder scenes,
+Open `demos/<project>/storyboard.yml` and edit it by hand: shorten captions, reorder scenes,
 remove what you don't need. Five to eight scenes is a good size. Then check it:
 
 ```bash
-npm run validate -- demo/storyboard.yml
+npm run validate -- demos/<project>/storyboard.yml
 ```
 
-With no file given, `npm run validate` checks the sample and `demo/storyboard.yml`.
+With no file given, `npm run validate` checks the sample and every `demos/<project>/storyboard.yml`.
 Every problem is listed with its scene number. The command exits non-zero on any
 error, including a missing image. Saving a storyboard in Kiro runs the same check
 through a hook.
 
 ### 4. Build the apps
 
-Both apps read `demo/` only. Each app's README has the dev server and sample commands:
+Both apps read `demos/<project>/` only. Each app's README has the dev server and sample commands:
 
 ```bash
-npm run build -w apps/demo-game          # SkeleTeller Quest
-npm run build -w apps/slide-walkthrough  # SkeleTeller Storybook
+npm run build -w apps/demo-game --demo=<project>          # SkeleTeller Quest
+npm run build -w apps/slide-walkthrough --demo=<project>  # SkeleTeller Storybook
 ```
 
 Change the storyboard and rebuild to update both. No app code is edited per project.

@@ -59,7 +59,7 @@ voice or audio pipelines, accounts, hosting features, or saved history.
 ## Where things go
 
 - `skeleton/`: schema, validator, sample storyboard, scene docs.
-- `demo/`: the user's `storyboard.yml` and `assets/`, written by the intake procedure. Both apps build from here.
+- `demos/<project>/`: the user's `storyboard.yml` and `assets/`, written by the intake procedure. Both apps build from here.
 - `project/`: optional input folder for a source project. Ignored by git.
 - `.agents/`: local review and task output. Ignored by git.
 

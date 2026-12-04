@@ -17,12 +17,12 @@ SkeleTeller tells a project's story from its bones — the storyboard. Write one
 
 ## Try it
 
-- **SkeleTeller Quest:** https://lanly-dev.github.io/SkeleTeller/quest/
-- **SkeleTeller Storybook:** https://lanly-dev.github.io/SkeleTeller/storybook/
+- **SkeleTeller Quest:** https://lanly-dev.github.io/SkeleTeller/spectregram/quest/
+- **SkeleTeller Storybook:** https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/
 
 **Second demo, Kiro InteractionKit** (last year's Grand Prize winner, drafted from its GitHub URL): [Quest](https://lanly-dev.github.io/SkeleTeller/interactionkit/quest/) · [Storybook](https://lanly-dev.github.io/SkeleTeller/interactionkit/storybook/). Its storyboard is `demos/interactionkit/storyboard.yml`; screenshot credits are in `demos/interactionkit/CREDITS.md`.
 
-The first pair is built from `demo/storyboard.yml`: a demo of [SpectreGram](https://github.com/lanly-dev/SpectreGram), another Kiroween 2026 entry, drafted from its GitHub URL by the `generate-storyboard` workflow and trimmed by hand.
+The first pair is built from `demos/spectregram/storyboard.yml`: a demo of [SpectreGram](https://github.com/lanly-dev/SpectreGram), another Kiroween 2026 entry, drafted from its GitHub URL by the `generate-storyboard` workflow and trimmed by hand.
 
 ## What is This?
 
@@ -46,7 +46,7 @@ apps/
 ├── demo-game/        # App A, SkeleTeller Quest: storyboard → playable game
 └── slide-walkthrough/ # App B, SkeleTeller Storybook: storyboard → interactive slides
 
-demo/                 # Your storyboard and assets (drafted by Kiro)
+demos/                # One folder per demoed project: storyboard + assets (drafted by Kiro)
 
 .kiro/                # Kiro layer: specs, steering, hooks, workflows
 ```
@@ -54,14 +54,15 @@ demo/                 # Your storyboard and assets (drafted by Kiro)
 ## Quick Start
 
 1. **Clone this repo and open it in Kiro.** Run `npm install` once.
-2. **Point Kiro at your project.** Give it a local folder path or a public GitHub URL and ask it to draft a storyboard. Kiro writes `demo/storyboard.yml` and copies the screenshots it picks into `demo/assets/`.
+2. **Point Kiro at your project.** Give it a local folder path or a public GitHub URL and ask it to draft a storyboard. Kiro writes `demos/<project>/storyboard.yml` and copies the screenshots it picks into `demos/<project>/assets/`.
 3. **Trim the draft by hand** and check it:
    ```bash
-   npm run validate -- demo/storyboard.yml
+   npm run validate -- demos/<project>/storyboard.yml
    ```
-4. **Build the two apps** from `demo/`:
-   - Game: `npm run build -w apps/demo-game`
-   - Slides: `npm run build -w apps/slide-walkthrough`
+4. **Build the two apps** from `demos/<project>/`:
+   - Game: `npm run build -w apps/demo-game --demo=<project>`
+   - Slides: `npm run build -w apps/slide-walkthrough --demo=<project>`
+   `--demo` can be left out while there is only one demo. Pushing to `main` publishes each demo at `/<project>/quest/` and `/<project>/storybook/`.
 
 See `skeleton/README.md` for the full procedure.
 

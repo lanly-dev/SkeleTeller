@@ -44,7 +44,7 @@ Record each shot as its own clip. The voice-over is written to be read at a calm
 - **Voice-over:** "Step one: give Kiro a project folder or a GitHub URL. A Kiro workflow reads the README, picks the best screenshots, writes the story and checks it."
 
 ### Shot 5: Step 2, the storyboard (1:13–1:28)
-- **On screen:** `demo/storyboard.yml` open in Kiro. Scroll past the theme block (mood, avatar, props) and two scenes with captions and callouts.
+- **On screen:** `demos/spectregram/storyboard.yml` open in Kiro. Scroll past the theme block (mood, avatar, props) and two scenes with captions and callouts.
 - **Text:** `Step 2: trim the storyboard`
 - **Voice-over:** "Step two: read the draft and trim it. It's one plain YAML file: seven scenes, the captions, numbered callouts on each screenshot, and a theme that picks the character and the look."
 
@@ -122,5 +122,5 @@ Record each shot as its own clip. The voice-over is written to be read at a calm
 - [ ] Copy the GitHub URL and the new caption to the clipboard before recording, so you paste rather than type.
 - [ ] Have a finished `generate-storyboard` run ready to cut to.
 - [ ] Rehearse the game path in shot 8 once.
-- [ ] After shot 10, undo the caption edit in `demo/storyboard.yml` before committing anything.
+- [ ] After shot 10, undo the caption edit in `demos/spectregram/storyboard.yml` before committing anything.
 - [ ] Final cut under 3:00. Upload as Public on YouTube and check it plays in a private window.

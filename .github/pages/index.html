@@ -56,8 +56,13 @@
         font-size: 20px;
         color: #ffb347;
       }
-      small a {
+      small a,
+      p a {
         color: #ffb347;
+      }
+      h2 {
+        margin: 36px 0 4px;
+        font-size: 22px;
       }
     </style>
   </head>
@@ -65,44 +70,48 @@
     <main>
       <h1>SkeleTeller</h1>
       <p>
-        One storyboard file tells a project's story two ways. This site shows both tellings of the same storyboard, built from the repository's <code>demo/storyboard.yml</code>.
+        One storyboard file tells a project's story two ways: <strong>Quest</strong>, a small game you walk through,
+        and <strong>Storybook</strong>, an illustrated book you page through. Kiro drafts each storyboard from the
+        project's GitHub URL. Each demo below is one storyboard in the repository's <code>demos/</code> folder.
       </p>
+      <h2>SpectreGram</h2>
+      <p>A desktop audio analyser that spots lossy files dressed up as lossless. A Kiroween 2026 entry.</p>
       <ul>
         <li>
-          <a class="app" href="./quest/">
+          <a class="app" href="./spectregram/quest/">
             <strong>SkeleTeller Quest</strong>
-            A playable walk-around game. Each scene is an area; walk to its station to see the feature.
+            Walk to each area's station to see the feature and its numbered callouts.
           </a>
         </li>
         <li>
-          <a class="app" href="./storybook/">
+          <a class="app" href="./spectregram/storybook/">
             <strong>SkeleTeller Storybook</strong>
-            An interactive slide walkthrough. Page through the same scenes at your own pace and click the numbered points.
+            Turn the pages yourself and tap the numbered points.
           </a>
         </li>
       </ul>
+      <h2>Kiro InteractionKit</h2>
       <p>
-        The same two apps, built from a second storyboard that Kiro drafted from the GitHub URL of
-        <a href="https://github.com/Harpita-P/Kiro-InteractionKit" style="color: #ffb347">Kiro InteractionKit</a>,
-        the Kiroween 2025 Grand Prize winner (MIT, by Harpita Pandian; screenshots are from its repository):
+        Gesture controls for games and apps, and the Kiroween 2025 Grand Prize winner.
+        <small>(<a href="https://github.com/Harpita-P/Kiro-InteractionKit">MIT, by Harpita Pandian</a>; screenshots from its repository.)</small>
       </p>
       <ul>
         <li>
           <a class="app" href="./interactionkit/quest/">
-            <strong>Kiro InteractionKit: Quest</strong>
+            <strong>SkeleTeller Quest</strong>
             Walk through Math-O-Lantern and Holo-Board, the two apps built on the kit.
           </a>
         </li>
         <li>
           <a class="app" href="./interactionkit/storybook/">
-            <strong>Kiro InteractionKit: Storybook</strong>
+            <strong>SkeleTeller Storybook</strong>
             The same story, page by page.
           </a>
         </li>
       </ul>
       <p>
         <small>
-          Built with Kiro for Kiroween 2026. Source and storyboard:
+          Built with Kiro for Kiroween 2026. Source and storyboards:
           <a href="https://github.com/lanly-dev/SkeleTeller">github.com/lanly-dev/SkeleTeller</a>
         </small>
       </p>

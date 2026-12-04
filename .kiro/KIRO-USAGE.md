@@ -13,7 +13,7 @@ Last checked: 2026-11-20, after the Storybook (Phase 3) build.
   repository (two reviewers on different models, then an aggregator). Its findings
   drove the cleanup of the post-pivot specs, schema, hooks and this write-up. The
   review reports are local working files and are not committed.
-- **Kiro Web:** built the first half of the game (shared prepare helper and demo-game T0 to T5) in autonomous mode from a single prompt that pointed it at `AGENTS.md` and the task list. It worked overnight with no questions, one commit per task, and opened PR #1 (merged after a review fix). The specs and steering in the repo were enough context: it touched no spec or retired file. Its one deviation, build scripts hard-wired to the sample storyboard instead of `demo/`, was caught in the IDE and fixed there.
+- **Kiro Web:** built the first half of the game (shared prepare helper and demo-game T0 to T5) in autonomous mode from a single prompt that pointed it at `AGENTS.md` and the task list. It worked overnight with no questions, one commit per task, and opened PR #1 (merged after a review fix). The specs and steering in the repo were enough context: it touched no spec or retired file. Its one deviation, build scripts hard-wired to the sample storyboard instead of `demos/<project>/`, was caught in the IDE and fixed there.
 - **Kiro IDE after the Web batch:** the drawing, panels and wiring (T6 to T8) need someone to look at the screen, so they were built in the IDE and checked with screenshots from a headless browser driven over the DevTools protocol. The first screenshot showed the character drawn on top of the station, which led to a design change recorded in the spec before the code.
 - **Kiro IDE for Phase 3:** the Storybook was built in the IDE from its spec, which was committed before any of its code. Its pure modules (slide model, router, theme) were written test-first against the sample storyboard. The browser checks found three problems the unit tests could not: the browser's back gesture swallowing a swipe, a large gap in the stacked phone layout, and an off-screen live region making the window scroll. Each was fixed and rechecked.
 - **Kiro IDE for the illustrated storybook:** the user asked for "a true storybook" with artwork. With no image model in the session, Kiro drew the art as SVG in code from the storyboard theme, showed a sample cover for approval, then wrote requirements 13 to 22 into the spec and committed them before each round of code. Screenshots drove the art: a ghost arm that looked like a bone, a crowded end card, and objects too thin to tap were each found by looking and fixed.
@@ -62,7 +62,7 @@ superseded, as a record of the 2026-11-18 pivot.
   rule and the scope caps. It points to `AGENTS.md` for status instead of copying
   it, after an earlier copy went stale.
 - `storyboard-drafting.md` (manual): how Kiro turns a project's README and
-  screenshots into `demo/storyboard.yml`, with capture selection rules and the
+  screenshots into `demos/<project>/storyboard.yml`, with capture selection rules and the
   scene and theme rules.
 
 ## Hooks
@@ -71,7 +71,7 @@ superseded, as a record of the 2026-11-18 pivot.
 
 | Hook | Trigger | Action |
 |---|---|---|
-| Validate Storyboard on Save | Save of a `.yml` in `demo/` or `skeleton/examples/` | `npm run validate` |
+| Validate Storyboard on Save | Save of a `.yml` in `demos/<project>/` or `skeleton/examples/` | `npm run validate` |
 | Test Validator on Schema Changes | Save under `skeleton/schema/` or `skeleton/src/` | `npm test` |
 | Confirm File Deletions | Before `delete_file` | Asks the user to confirm |
 | SkeleTeller Session Context | Session start | Briefs the agent on the project and its rules |

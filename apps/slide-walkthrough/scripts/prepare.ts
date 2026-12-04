@@ -1,20 +1,24 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pickDemo } from '../../../skeleton/src/demos';
 import { prepareStoryboard } from '../../../skeleton/src/prepare';
 
 const appDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const repoRoot = path.resolve(appDir, '../..');
-const DEFAULT_STORYBOARD = path.join(repoRoot, 'demo/storyboard.yml');
 
-/** Explicit argument (relative to the current folder), else demo/storyboard.yml. No fallback. */
+/**
+ * A storyboard path argument (relative to the current folder), else the demo named
+ * with `--demo=<name>` (npm passes it as npm_config_demo) or the DEMO environment variable,
+ * else the only demo in demos/.
+ */
 function pickStoryboard(arg: string | undefined): string {
-  if (arg) return path.resolve(arg);
-  if (!fs.existsSync(DEFAULT_STORYBOARD)) {
-    console.error(`No storyboard found at ${path.relative(repoRoot, DEFAULT_STORYBOARD)}. Pass a storyboard path as the first argument.`);
+  const pick = pickDemo(repoRoot, { path: arg, name: process.env.npm_config_demo || process.env.DEMO || undefined });
+  if (!pick.ok) {
+    console.error(pick.message);
     process.exit(1);
   }
-  return DEFAULT_STORYBOARD;
+  return pick.storyboard;
 }
 
 // npm runs a workspace's `prepare` script during `npm install` and `npm ci`. Do nothing then,

@@ -1,0 +1,32 @@
+# demos/
+
+One folder per project being demoed. Both apps build from any of them.
+
+```
+demos/
+  <project>/
+    storyboard.yml   the storyboard: Kiro drafts it, you trim it
+    assets/          the screenshots it references, copied in by Kiro
+    CREDITS.md       where the screenshots came from, if they are not yours
+```
+
+| Demo | Project | Live |
+|---|---|---|
+| `spectregram/` | [SpectreGram](https://github.com/lanly-dev/SpectreGram), a Kiroween 2026 entry | [Quest](https://lanly-dev.github.io/SkeleTeller/spectregram/quest/) · [Storybook](https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/) |
+| `interactionkit/` | [Kiro InteractionKit](https://github.com/Harpita-P/Kiro-InteractionKit), the Kiroween 2025 Grand Prize winner | [Quest](https://lanly-dev.github.io/SkeleTeller/interactionkit/quest/) · [Storybook](https://lanly-dev.github.io/SkeleTeller/interactionkit/storybook/) |
+
+## Add a demo
+
+Ask Kiro to draft a storyboard from your project's folder or GitHub URL into
+`demos/<project>/storyboard.yml` (see `skeleton/README.md`). Then, from the repository root:
+
+```bash
+npm run validate -- demos/<project>/storyboard.yml
+npm run dev -w apps/demo-game --demo=<project>
+npm run dev -w apps/slide-walkthrough --demo=<project>
+```
+
+When only one demo exists, `--demo` can be left out. Pushing to `main` publishes
+every demo at `/<project>/quest/` and `/<project>/storybook/`.
+
+For a minimal working example, see `skeleton/examples/sample-project.yml`.
