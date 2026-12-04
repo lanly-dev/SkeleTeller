@@ -116,12 +116,14 @@ https://github.com/lanly-dev/SkeleTeller
 
 ## 8. Image gallery
 
-Upload 3 to 5 screenshots (3:2 works best):
-1. The game with the "Press E to view" bubble over a station.
-2. An open station panel with numbered callouts.
-3. A Storybook spread with a hotspot note showing.
-4. `demo/storyboard.yml` open in Kiro.
-5. The `.kiro/` folder in Kiro with a spec open.
+Upload in this order. All are 1500×1000 (3:2) and in `docs/submission/screenshots/`:
+1. `5-one-storyboard-two-demos.png`: the same scene in both apps. Use it as the thumbnail too.
+2. `1-quest-station.png`: the game at a station with the "Press E to view" bubble.
+3. `2-quest-panel.png`: an open station with numbered callouts.
+4. `3-storybook-cover.png`: the Storybook cover.
+5. `4-storybook-hotspot.png`: a Storybook spread with a hotspot note showing.
+6. [Take yourself] `demo/storyboard.yml` open in Kiro.
+7. [Take yourself] the `.kiro/` folder in Kiro with a spec open.
 
 ---
 
