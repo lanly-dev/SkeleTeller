@@ -46,6 +46,8 @@ apps/storybook/build/
 .env.*
 # Local copy of the Pages site, from running the deploy steps by hand
 _site/
+# Local site built by npm run build:site, one folder per demoed project
+sites/
 # Temporary files
 *.tmp
 *.temp

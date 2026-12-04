@@ -40,6 +40,9 @@ npm run build -w apps/quest --demo=<project>          # static site in apps/ques
 npm run build -w apps/storybook --demo=<project>  # static site in apps/storybook/dist/
 ```
 
+To build every demo at once into `sites/<project>/quest/` and `sites/<project>/storybook/`,
+run `npm run build:site` from the repository root. The Pages deploy runs the same script.
+
 Use `dev:sample` or `build:sample` instead to try either app with the sample
 storyboard in `skeleton/examples/`. Pushing to `main` deploys both apps to GitHub
 Pages through `.github/workflows/pages.yml`.

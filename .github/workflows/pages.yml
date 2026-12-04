@@ -6,7 +6,8 @@ name: Deploy apps to GitHub Pages
 #   /<name>/quest/ and /<name>/storybook/  one pair per demos/<name>/storyboard.yml
 #   /quest/ and /storybook/              redirect to DEFAULT_DEMO (older links)
 # With no demos yet, the skeleton sample is published as /sample/ instead,
-# so the site always shows a working demo.
+# so the site always shows a working demo. The layout is made by scripts/build-site.ts.
+
 on:
   push:
     branches: [main]
@@ -45,41 +46,10 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
-      - name: Build every demo
-        run: |
-          mkdir -p _site
-          demos=""
-          for sb in demos/*/storyboard.yml; do
-            [ -f "$sb" ] && demos="$demos $(basename "$(dirname "$sb")")"
-          done
-          if [ -z "$demos" ]; then
-            echo "No demos yet, publishing the skeleton sample as /sample/"
-          fi
-          for name in ${demos:-sample}; do
-            if [ "$name" = sample ]; then sb=skeleton/examples/taskflow/storyboard.yml; else sb="demos/$name/storyboard.yml"; fi
-            echo "Building $name from $sb"
-            for pair in "quest:quest" "storybook:storybook"; do
-              app=${pair%%:*}; route=${pair##*:}
-              npm run prepare -w "apps/$app" -- "../../$sb"
-              npm exec -w "apps/$app" -- vite build
-              mkdir -p "_site/$name"
-              cp -r "apps/$app/dist" "_site/$name/$route"
-            done
-          done
-          first=$(echo ${demos:-sample} | cut -d' ' -f1)
-          case " $demos " in *" $DEFAULT_DEMO "*) first=$DEFAULT_DEMO ;; esac
-          echo "first=$first" >> "$GITHUB_ENV"
+      # Same script as npm run build:site locally, so both produce the same site.
+      - name: Build every demo into _site
+        run: npm run build:site -- _site
 
-      - name: Assemble the site
-        run: |
-          cp .github/pages/index.html _site/index.html
-          # Keep the original /quest/ and /storybook/ links working.
-          for route in quest storybook; do
-            mkdir -p "_site/$route"
-            target="../$first/$route/"
-            printf '<!doctype html><meta charset="utf-8"><title>Moved</title><meta http-equiv="refresh" content="0; url=%s"><link rel="canonical" href="%s"><script>location.replace("%s" + location.search + location.hash)</script><a href="%s">Moved here</a>\n' "$target" "$target" "$target" "$target" > "_site/$route/index.html"
-          done
-          touch _site/.nojekyll
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v5

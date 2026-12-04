@@ -26,6 +26,12 @@ npm run dev -w apps/quest --demo=<project>
 npm run dev -w apps/storybook --demo=<project>
 ```
 
+To build every demo at once, grouped by project the same way as the live site:
+
+```bash
+npm run build:site        # writes sites/<project>/quest/ and sites/<project>/storybook/
+```
+
 When only one demo exists, `--demo` can be left out. Pushing to `main` publishes
 every demo at `/<project>/quest/` and `/<project>/storybook/`.
 

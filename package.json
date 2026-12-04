@@ -10,7 +10,8 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p apps/quest/tsconfig.json && tsc --noEmit -p apps/storybook/tsconfig.json",
-    "validate": "tsx skeleton/src/cli.ts"
+    "validate": "tsx skeleton/src/cli.ts",
+    "build:site": "tsx scripts/build-site.ts"
   },
   "devDependencies": {
     "@types/node": "22.15.0",

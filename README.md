@@ -62,7 +62,9 @@ demos/                # One folder per demoed project: storyboard + assets (draf
 4. **Build the two apps** from `demos/<project>/`:
    - Game: `npm run build -w apps/quest --demo=<project>`
    - Slides: `npm run build -w apps/storybook --demo=<project>`
+   - Every demo at once: `npm run build:site` writes `sites/<project>/quest/` and `sites/<project>/storybook/`, the same layout as the live site.
    `--demo` can be left out while there is only one demo. Pushing to `main` publishes each demo at `/<project>/quest/` and `/<project>/storybook/`.
+
 
 See `skeleton/README.md` for the full procedure.
 
