@@ -1,3 +1,5 @@
+> **Superseded:** use `docs/submission/devpost.md`, which follows the Devpost form field by field and is kept current. This earlier draft is kept for reference.
+
 # SkeleTeller: Devpost submission
 
 Paste each section into the matching Devpost field. Items in [brackets] need you.
@@ -50,7 +52,7 @@ The two apps are different kinds of thing: one you play, one you read. Both run 
 1. Clone the repo, open it in Kiro, and run `npm install`.
 2. Ask Kiro to draft a storyboard from your project folder or GitHub URL. The `generate-storyboard` workflow writes `demos/spectregram/storyboard.yml` and copies the screenshots it picks.
 3. Trim the draft. A hook validates it every time you save.
-4. Run `npm run build -w apps/quest` and `npm run build -w apps/storybook`. Push, and GitHub Pages hosts both.
+4. Run `npm run build:site` to build both apps for every demo into `sites/<project>/`. Push, and GitHub Pages hosts them.
 
 The art is drawn in code (SVG and canvas) from a theme block in the storyboard: a mood (cozy, neon, spooky, clean), a character (explorer, robot, ghost) and props. Every project gets its own look with no image files to make or license.
 
@@ -94,7 +96,7 @@ After the first scaffold, every spec change was committed before the code that i
 ### Kiro IDE and Kiro Web
 
 - **Kiro Web** built the first half of the game overnight in autonomous mode, from one prompt pointing at `AGENTS.md` and the task list. It asked no questions, made one commit per task, and opened a pull request. The specs and steering were enough context for it to work alone.
-- **Kiro IDE** did the visual work. Kiro drove a headless browser, took screenshots and looked at them. That caught bugs the 172 unit tests could not, such as a ghost arm that looked like a bone, a tree that hid the character, and a browser back gesture that swallowed page swipes.
+- **Kiro IDE** did the visual work. Kiro drove a headless browser, took screenshots and looked at them. That caught bugs the 180 unit tests could not, such as a ghost arm that looked like a bone, a tree that hid the character, and a browser back gesture that swallowed page swipes.
 
 ### Spec-driven compared with vibe coding
 

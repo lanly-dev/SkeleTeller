@@ -13,12 +13,16 @@ SkeleTeller tells a project's story from its bones — the storyboard. Write one
 
 ## Try it
 
-- **SkeleTeller Quest:** https://lanly-dev.github.io/SkeleTeller/spectregram/quest/
-- **SkeleTeller Storybook:** https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/
+**Start here:** https://lanly-dev.github.io/SkeleTeller/ (no login, works on desktop and phone)
 
-**Second demo, Kiro InteractionKit** (last year's Grand Prize winner, drafted from its GitHub URL): [Quest](https://lanly-dev.github.io/SkeleTeller/interactionkit/quest/) · [Storybook](https://lanly-dev.github.io/SkeleTeller/interactionkit/storybook/). Its storyboard is `demos/interactionkit/storyboard.yml`; screenshot credits are in `demos/interactionkit/CREDITS.md`.
+The two apps, each shown with two sample projects:
 
-The first pair is built from `demos/spectregram/storyboard.yml`: a demo of [SpectreGram](https://github.com/lanly-dev/SpectreGram), another Kiroween 2026 entry, drafted from its GitHub URL by the `generate-storyboard` workflow and trimmed by hand.
+| Sample project | SkeleTeller Quest | SkeleTeller Storybook |
+|---|---|---|
+| [SpectreGram](https://github.com/lanly-dev/SpectreGram), an audio analyser and another Kiroween 2026 entry | [Play](https://lanly-dev.github.io/SkeleTeller/spectregram/quest/) | [Read](https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/) |
+| [Kiro InteractionKit](https://github.com/Harpita-P/Kiro-InteractionKit), the Kiroween 2025 Grand Prize winner | [Play](https://lanly-dev.github.io/SkeleTeller/interactionkit/quest/) | [Read](https://lanly-dev.github.io/SkeleTeller/interactionkit/storybook/) |
+
+Each sample is only a storyboard in `demos/<project>/`. Kiro's `generate-storyboard` workflow drafted both from their GitHub URLs, and a person trimmed the callouts by hand. The app code is the same for both.
 
 ## What is This?
 
@@ -43,9 +47,28 @@ apps/
 └── storybook/        # App B, SkeleTeller Storybook: storyboard → interactive slides
 
 demos/                # One folder per demoed project: storyboard + assets (drafted by Kiro)
+├── spectregram/
+└── interactionkit/
+
+scripts/build-site.ts # Builds every demo into sites/ (also used by the Pages deploy)
+sites/                # Build output, one folder per project (git-ignored)
+docs/                 # Icon and submission material
 
 .kiro/                # Kiro layer: specs, steering, hooks, workflows
 ```
+
+`apps/` holds code only, one copy of each app. Project names appear on the input (`demos/<project>/`) and the output (`sites/<project>/`), never on the app folders.
+
+## How Kiro built it
+
+Everything was built in Kiro, spec-first. The evidence is in [`/.kiro`](.kiro):
+
+- **Specs** in `.kiro/specs/`: `storyboard-schema`, `storyboard-intake`, `quest` and `storybook`, each with requirements, design and tasks, committed before their code. The retired video-app specs are kept in `.kiro/specs/_retired/`.
+- **Steering** in `.kiro/steering/`: project rules and scope caps, and how to draft a storyboard from a project.
+- **Hooks** in `.kiro/hooks/`: validate a storyboard on save, run tests on schema changes, confirm deletions, brief each session.
+- **Workflow** `.kiro/workflows/generate-storyboard.workflow.json`: a folder or GitHub URL in, a validated storyboard out.
+
+The full write-up is [`.kiro/KIRO-USAGE.md`](.kiro/KIRO-USAGE.md).
 
 ## Quick Start
 
@@ -60,7 +83,6 @@ demos/                # One folder per demoed project: storyboard + assets (draf
    - Slides: `npm run build -w apps/storybook --demo=<project>`
    - Every demo at once: `npm run build:site` writes `sites/<project>/quest/` and `sites/<project>/storybook/`, the same layout as the live site.
    `--demo` can be left out while there is only one demo. Pushing to `main` publishes each demo at `/<project>/quest/` and `/<project>/storybook/`.
-
 
 See `skeleton/README.md` for the full procedure.
 
@@ -88,3 +110,5 @@ MIT — see LICENSE file
 ## Credits
 
 Built with [Kiro](https://kiro.dev) for Kiroween 2026.
+
+The Kiro InteractionKit screenshots in `demos/interactionkit/assets/` are from [its repository](https://github.com/Harpita-P/Kiro-InteractionKit), Copyright (c) 2025 Harpita Pandian, used under the MIT License. See `demos/interactionkit/CREDITS.md`.

@@ -8,6 +8,7 @@ Kiroween 2026 entry — **Skeleton Crew**. Read this file first in every session
 - **Output-2 clarification (2026-11-11):** the second output is **not an interactive demo of the target project itself** — it is a **slide walkthrough of the same storyboard, interactive like a storybook**: the viewer turns the pages/slides themselves, clicks hotspots/callouts to reveal the explanation, and moves at their own pace. The slides carry the project's captures and story; they do not run the project live.
 - **Name DECIDED 2026-11-11: SkeleTeller** (skeleton + storyteller — it tells a project's story from its bones, the storyboard; replaces the Boneprint working title). Collision check run 2026-11-11: no exact "SkeleTeller" found in web / GitHub / Devpost searches. **Watch-out:** every search fuzzy-matches **Skeletor** (the Mattel character, plus existing Skeletor-named software — a UI build-tool ecosystem and skeleton-generator packages) — expect search confusion; trademark registers and domain availability NOT checked. The two apps are functional titles for now — Demo Game and Slide Walkthrough (proposed labels: SkeleTeller Quest / SkeleTeller Storybook — confirm before specs are written).
 - Repo `lanly-dev/SkeleTeller` — **created and public** (Phase 0/1 skeleton + `/.kiro` specs built in Kiro; app icon committed). The demo-video specs/folder in it predate the 2026-11-18 pivot and are superseded (see top Status bullet).
+- **State 2026-12-04:** both apps live on GitHub Pages for two sample projects, SpectreGram (`demos/spectregram/`) and Kiro InteractionKit (`demos/interactionkit/`), from https://lanly-dev.github.io/SkeleTeller/. 180 tests pass. Left: the YouTube video, the Devpost form (draft in `docs/submission/devpost.md`), and the optional blog and social posts.
 - Deadline: **Fri Dec 4, 2026, 2:00 PM PT**. This is the biggest of the four entries and the long pole of the schedule — it starts first.
 
 ## What this is
@@ -104,15 +105,15 @@ Sources: the hackathon overview, the Official Rules, and the Resources tab at ki
 - No accounts, no project hosting, no saved history beyond local files. The input is one project + one storyboard per run.
 
 ## Acceptance checks
-- [ ] One storyboard spec produces BOTH outputs (demo game + slide walkthrough) with no hand-editing of app code in between.
-- [ ] Editing the storyboard (change a scene's text, reorder scenes) changes both outputs accordingly on a re-run.
-- [ ] A demo for a sample project can be produced from `skeleton/` by following the skeleton README alone.
-- [ ] Demo Game and Slide Walkthrough each run from their own folder, from the working URL(s) (both hosted; the game is actually playable in the browser — character moves, areas in storyboard order, interactables show the captures/captions), sharing visibly the same storyboard and scene primitives.
+- [x] One storyboard spec produces BOTH outputs (demo game + slide walkthrough) with no hand-editing of app code in between.
+- [x] Editing the storyboard (change a scene's text, reorder scenes) changes both outputs accordingly on a re-run.
+- [x] A demo for a sample project can be produced from `skeleton/` by following the skeleton README alone.
+- [x] Demo Game and Slide Walkthrough each run from their own folder, from the working URL(s) (both hosted; the game is actually playable in the browser — character moves, areas in storyboard order, interactables show the captures/captions), sharing visibly the same storyboard and scene primitives.
 - [ ] Dogfood: the procedure produces a real demo for at least one other entry (e.g. Skinwalker or SpectreGram), and this entry's own submission video is a recording of playing App A's game and paging through App B.
 
 ## Packaging checklist
-- [ ] Public repo with the folder layout above + MIT license + `/.kiro`.
-- [ ] Working URLs for BOTH apps.
+- [x] Public repo with the folder layout above + MIT license + `/.kiro`.
+- [x] Working URLs for BOTH apps.
 - [ ] Demo video < 3 min, public YouTube — a screen recording, not an app output: three clear acts: the skeleton + storyboard spec (~30s) → the demo game being played, character running around the themed world (~60s) → the slide walkthrough being paged through (~60s).
 - [ ] Devpost description + Kiro-usage write-up — for this entry the write-up is a scoring surface: specs, steering, hooks, and the draft-storyboard-from-a-project moment get named explicitly. Frame App B honestly as an interactive slide/storybook walkthrough, never as a live demo of the target project.
 - [ ] Blog post (Bonus Blog prize) + one social post starting with `#KiroweenHackathon26`.
@@ -120,7 +121,7 @@ Sources: the hackathon overview, the Official Rules, and the Resources tab at ki
 ## Open decisions
 1. ~~App names final?~~ **DECIDED 2026-11-19:** SkeleTeller Quest (App A, demo game) and SkeleTeller Storybook (App B, slide walkthrough).
 2. ~~Stack?~~ **DECIDED 2026-11-19:** one web stack for the whole repo. Vite + TypeScript (strict, no UI framework); Canvas 2D for the game, static pages for the slides; one shared TypeScript validator (Ajv + js-yaml) in `skeleton/`; Vitest; GitHub Pages via GitHub Actions. Python and FFmpeg dropped with the video app. Recorded in `/.kiro/specs/skeleteller-core.md`.
-3. First dogfood project: this entry itself, or Skinwalker / SpectreGram first?
+3. ~~First dogfood project?~~ **DONE 2026-11-20 / 2026-12-04:** SpectreGram first (`demos/spectregram/`), then Kiro InteractionKit, the Kiroween 2025 Grand Prize winner (`demos/interactionkit/`, MIT, credited).
 
 ## How we work
 - **No automatic commits or pushes (user rule, 2026-12-04).** Leave every change uncommitted for the user to review. Commit or push only when the user asks for it in that turn.
