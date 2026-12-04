@@ -1,6 +1,6 @@
 # SkeleTeller demo video script
 
-**Length:** 2:52 (the limit is under 3:00).
+**Length:** 2:57 (the limit is under 3:00).
 **Structure:** contest intro (what Skeleton Crew means) → problem (why it's worth it) → what it is → how to use it → quick run of both outputs → close.
 **Rules:** contest framing first, gameplay on screen by 0:22. No waiting on screen. Paste, don't type. No music you don't own. Full-screen browser (F11) so no tabs or bookmarks show.
 
@@ -36,7 +36,7 @@ Record each shot as its own clip. The voice-over is written to be read at a calm
 
 ---
 
-## Act 2: What it is and how to use it (0:58–1:48)
+## Act 2: What it is and how to use it (0:58–1:49)
 
 ### Shot 4: Step 1, point Kiro at a project (0:58–1:13)
 - **On screen:** Kiro IDE chat. Paste `https://github.com/lanly-dev/SpectreGram` and start the `generate-storyboard` workflow. Jump-cut straight to the finished run summary.
@@ -53,40 +53,40 @@ Record each shot as its own clip. The voice-over is written to be read at a calm
 - **Text:** `Specs, hooks and steering in /.kiro`
 - **Voice-over:** "The whole thing was built spec-first in Kiro. A hook validates the storyboard every time you save, and a steering doc teaches Kiro how to write one."
 
-### Shot 7: Step 4, build (1:40–1:48)
+### Shot 7: Step 4, build (1:40–1:49)
 - **On screen:** terminal. Paste `npm run build:site`. Jump-cut to the last line ("Built 2 demos (interactionkit, spectregram) into sites/"), then show the `sites/` folder in the explorer: `spectregram/quest/`, `spectregram/storybook/`, `interactionkit/quest/`, `interactionkit/storybook/`.
 - **Text:** `Step 3: build. Both apps, no app code.`
 - **Voice-over:** "Step three: build. One command turns every storyboard into both apps, and you never touch app code."
 
 ---
 
-## Act 3: Quick run of the outputs (1:48–2:42)
+## Act 3: Quick run of the outputs (1:49–2:47)
 
-### Shot 8: SkeleTeller Quest (1:48–2:06)
+### Shot 8: SkeleTeller Quest (1:49–2:07)
 - **On screen:** reload the game so the counter starts at 0. Walk right, brush the pumpkin so it wobbles, press E next to it for the ghost's remark, open a station, close it, and see the check mark and `Seen 1 / 6`. Walk on to the exit and the confetti. Jump-cut the walking between areas.
 - **Text:** `Output 1: a game. One area per feature.`
 - **Voice-over:** "Output one is a game. Each area is one feature. Walk up to a screen to see it with its callouts. The ghost guides you, the props react, and the counter shows what you've seen."
 
-### Shot 9: SkeleTeller Storybook (2:06–2:24)
+### Shot 9: SkeleTeller Storybook (2:07–2:25)
 - **On screen:** the cover, then turn a page. Tap a numbered hotspot so its note appears. Tap a drawn object so it reacts. Show the ghost guide's hint. Press Read aloud for two seconds.
 - **Text:** `Output 2: a storybook. Read at your own pace.`
 - **Voice-over:** "Output two is a storybook of the same story. Turn the pages yourself, tap a hotspot to learn what that part of the screen does, or have it read aloud."
 
-### Shot 9b: Any project, even last year's winner (2:24–2:32)
+### Shot 9b: Any project, even last year's winner (2:25–2:37)
 - **On screen:** the landing page, click the Kiro InteractionKit Quest link. The purple-and-orange world loads; open the Holo-Board station so its numbered gesture list shows. Cut to its Storybook cover for one second.
 - **Text:** `Same apps. Another project: Kiro InteractionKit, Kiroween 2025 Grand Prize (MIT, Harpita Pandian)`
 - **Voice-over:** "And it works on any project. This is last year's Grand Prize winner, drafted by Kiro from its GitHub URL alone. Same apps, its own look."
 
-### Shot 10: Edit once, both change (2:32–2:42)
+### Shot 10: Edit once, both change (2:37–2:47)
 - **On screen:** split screen. Left: paste a new caption into `storyboard.yml` and save. Right: jump-cut to the rebuilt game and Storybook, both showing the new caption.
 - **Text:** `Edit once. Both demos update.`
 - **Voice-over:** "When your app changes, edit one line, rebuild, and both demos follow."
 
 ---
 
-## Close (2:42–2:52)
+## Close (2:47–2:57)
 
-### Shot 11: Call to action (2:42–2:52)
+### Shot 11: Call to action (2:47–2:57)
 - **On screen:** the repo README with the two live links and the MIT license. End on a card.
 - **Text:** `Open source, MIT` / `github.com/lanly-dev/SkeleTeller` / `Play: lanly-dev.github.io/SkeleTeller`
 - **Voice-over:** "SkeleTeller is open source. Clone it, point Kiro at your project, and give it a demo people will actually try."
