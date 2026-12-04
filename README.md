@@ -1,4 +1,4 @@
-# <img src="docs/icon.png" width="56" align="center" alt="SkeleTeller icon: a skeleton wizard with an open storybook"> SkeleTeller
+# <img src="docs/icon.png" alt="SkeleTeller icon: a skeleton wizard with an open storybook" width="40" height="40" align="top"> SkeleTeller
 
 **A Kiroween 2026 Skeleton Crew Entry**
 
