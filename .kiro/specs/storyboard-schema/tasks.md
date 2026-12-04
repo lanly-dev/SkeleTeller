@@ -1,6 +1,6 @@
 # Storyboard Schema and Validator — Tasks
 
-> Foundation for the game and the slides. Finish this before `demo-game` T1.
+> Foundation for the game and the slides. Finish this before `quest` T1.
 > Tasks are ordered so the repo stays working after each one.
 
 ## T0 — Workspace
@@ -37,7 +37,7 @@
 - **Done:** sample exits zero. A broken file exits non-zero and lists every error.
 
 ## T6 — Sample and docs
-- Convert `skeleton/examples/sample-project.yml`: remove durations and
+- Convert `skeleton/examples/taskflow/storyboard.yml`: remove durations and
   `total_duration`, normalize callout coordinates, add a `theme` block.
 - Update `skeleton/scene-types/README.md` and the sample-related part of
   `skeleton/README.md` for the new fields and for game areas and slides.

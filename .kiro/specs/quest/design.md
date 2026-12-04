@@ -37,7 +37,7 @@ Dependency versions pinned exactly.
 ## File structure (maps to tasks)
 
 ```
-apps/demo-game/
+apps/quest/
   scripts/prepare.ts     validate, write generated JSON, copy and contain assets
   src/main.ts            boot, wiring, resize, state
   src/world.ts           layoutWorld, Area and Station types       (pure)

@@ -1,16 +1,16 @@
 # SkeleTeller Storybook (Slide Walkthrough) — Tasks
 
 > Tasks map to the file structure in `design.md`. Build after the demo game is
-> playable (demo-game T9), per the order in `AGENTS.md`. T1 can land earlier
+> playable (quest T9), per the order in `AGENTS.md`. T1 can land earlier
 > because the game uses the same prepare function.
 
 ## T0 — Scaffold
-- `apps/slide-walkthrough/` with `package.json` (pinned, matching the root
+- `apps/storybook/` with `package.json` (pinned, matching the root
   workspace), `tsconfig.json` (strict), `vite.config.ts` (relative base),
   `index.html`, `src/style.css`.
 - Scripts: `prepare`, `dev`, `build` (prepare, typecheck, vite build), `test`.
-- Add `apps/slide-walkthrough/src/generated/` and `public/assets/` to `.gitignore`.
-- **Done:** `npm run dev -w apps/slide-walkthrough` serves a blank page and the
+- Add `apps/storybook/src/generated/` and `public/assets/` to `.gitignore`.
+- **Done:** `npm run dev -w apps/storybook` serves a blank page and the
   build is green.
 
 ## T1 — Shared prepare (`skeleton/src/prepare.ts`)
@@ -51,7 +51,7 @@
 - **Done:** the public URL loads and the sample can be paged through.
 
 ## T10 — README and acceptance
-- `apps/slide-walkthrough/README.md`: build, dev, controls, how scenes map to slides.
+- `apps/storybook/README.md`: build, dev, controls, how scenes map to slides.
 - Run the acceptance list in `requirements.md` and record the result as a dated note.
 - **Done:** every acceptance line passes or is listed with a reason.
 

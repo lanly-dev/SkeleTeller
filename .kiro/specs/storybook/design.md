@@ -1,7 +1,7 @@
 # SkeleTeller Storybook (Slide Walkthrough) — Design (spec-first)
 
 > Spec status: **Design**. Requirements live in `requirements.md`. Uses the same
-> stack and build pattern as `demo-game`, so both apps share one contract and one
+> stack and build pattern as `quest`, so both apps share one contract and one
 > prepare step. No framework, no CDN, no syntax highlighting library.
 
 ## Overview
@@ -53,7 +53,7 @@ uses the same function.
 
 ```
 skeleton/src/prepare.ts         shared prepare (new)
-apps/slide-walkthrough/
+apps/storybook/
   scripts/prepare.ts            wrapper around prepareStoryboard
   src/main.ts                   boot, wiring
   src/slides.ts                 storyboard -> SlideModel[]        (pure)

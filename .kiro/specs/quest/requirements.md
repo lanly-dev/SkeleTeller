@@ -1,6 +1,6 @@
 # SkeleTeller Quest (Demo Game) — Requirements (spec-first)
 
-> Spec status: **Requirements**. App A in `apps/demo-game/`. Replaces the retired
+> Spec status: **Requirements**. App A in `apps/quest/`. Replaces the retired
 > video app per the 2026-11-18 pivot in `AGENTS.md`. Names and the shared web
 > stack were approved in session on 2026-11-19. Scope caps in `AGENTS.md` bind
 > this spec: one fixed 2D walk-around engine, walk and interact only.
@@ -17,7 +17,7 @@ scene's capture, caption and narration.
   - `callout`: area with one station. The opened capture shows numbered hotspots. Selecting one reveals its label.
   - `code`: area with a terminal station. Interacting opens the snippet with highlighted lines.
   - `outro`: final area with an exit. Shows the closing caption and link.
-- **Acceptance:** The sample storyboard (`skeleton/examples/sample-project.yml`)
+- **Acceptance:** The sample storyboard (`skeleton/examples/taskflow/storyboard.yml`)
   yields seven areas in the same order as its scenes. Reordering scenes in the
   YAML reorders the areas after a rebuild.
 

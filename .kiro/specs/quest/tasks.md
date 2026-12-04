@@ -5,17 +5,17 @@
 > intent: one engine, no extras. Do not start T1 before the schema spec is merged.
 
 ## T0 — Scaffold
-- `apps/demo-game/` with `package.json` (pinned exact versions: vite, typescript,
+- `apps/quest/` with `package.json` (pinned exact versions: vite, typescript,
   vitest), `tsconfig.json` (strict), `vite.config.ts` (relative base),
   `vitest.config.ts`, `index.html`, `src/style.css`.
 - Scripts: `prepare`, `dev` (prepare then vite), `build` (prepare then tsc
   --noEmit then vite build), `test`.
-- Add `apps/demo-game/dist/` and `src/generated/` to `.gitignore`.
+- Add `apps/quest/dist/` and `src/generated/` to `.gitignore`.
 - **Done:** `npm run dev` shows a blank canvas page and `npm run build` is green.
 
 ## T1 — `scripts/prepare.ts`
 - Read storyboard path (default the demo named with `--demo=<name>`, or the only one in `demos/`) and call the shared
-  `prepareStoryboard` from `skeleton/src/prepare.ts` (see `slide-walkthrough`
+  `prepareStoryboard` from `skeleton/src/prepare.ts` (see `storybook`
   design and its task T1, which adds it). It validates, enforces asset containment,
   writes generated JSON and copies assets.
 - **Done:** the sample storyboard prepares cleanly. A missing asset and an
@@ -68,7 +68,7 @@
 - **Done:** the public URL loads and the sample tour completes.
 
 ## T12 — README and acceptance
-- `apps/demo-game/README.md`: install, build, dev, how the storyboard maps to
+- `apps/quest/README.md`: install, build, dev, how the storyboard maps to
   areas, controls.
 - Run the acceptance list from `requirements.md` against the sample and record the
   result as a dated note.

@@ -22,8 +22,8 @@ The skeleton is two layers: (1) the procedure code — storyboard schema, scene/
 ## Category fit + the one hard structural rule
 Skeleton Crew: build a lean, clear skeleton code template and prove its versatility with two distinct applications. **The repo must contain 2 separate folders for the 2 separate applications.** Layout (fixed):
 - `skeleton/` — the template itself (storyboard schema + scene/game/slide primitives + procedure + its `/.kiro` templates/steering/hooks).
-- `apps/demo-game/` — App A: storyboard → playable demo game.
-- `apps/slide-walkthrough/` — App B: the same storyboard format → interactive, storybook-style slide walkthrough.
+- `apps/quest/` — App A: storyboard → playable demo game.
+- `apps/storybook/` — App B: the same storyboard format → interactive, storybook-style slide walkthrough.
 The entry's own repo-level `/.kiro` also exists at root per the general package rules.
 
 Judges' test: the two apps must be genuinely different creatures on the same bones — one is *play* (a game world you run around in), the other is *turn the pages yourself* (slides with storybook interactivity). Different format, interaction model, and output, sharing one storyboard format and the same scene primitives. Two slide decks, or a reskin, fails the category.
@@ -64,7 +64,7 @@ Sources: the hackathon overview, the Official Rules, and the Resources tab at ki
 - **Public GitHub repo** (NOT GitLab or BitBucket) containing **all** source code, assets, and instructions required for the project to be functional.
 - An **open-source license file**, detectable and visible at the top of the repo page (About section).
 - **`/.kiro` directory at the root of the project**, showing usage of specs, hooks, and steering. **Do NOT add the `/.kiro` directory or sub-folders to `.gitignore`, as this could disqualify the submission.**
-- **Skeleton Crew only:** the repo must contain **2 separate repo folders for the 2 separate applications** (this entry's `apps/demo-game/` + `apps/slide-walkthrough/` layout satisfies this — keep them genuinely separate).
+- **Skeleton Crew only:** the repo must contain **2 separate repo folders for the 2 separate applications** (this entry's `apps/quest/` + `apps/storybook/` layout satisfies this — keep them genuinely separate).
 
 ### Submission package (all items required)
 - The category selected, plus any bonus prizes being claimed.
@@ -124,6 +124,6 @@ Sources: the hackathon overview, the Official Rules, and the Resources tab at ki
 
 ## How we work
 - **No automatic commits or pushes (user rule, 2026-12-04).** Leave every change uncommitted for the user to review. Commit or push only when the user asks for it in that turn.
-- **Demo layout (2026-12-04):** each demoed project is `demos/<project>/` (storyboard + assets); the two apps stay in `apps/demo-game/` and `apps/slide-walkthrough/`. Never make per-project copies of an app folder: that breaks the two-app rule.
+- **Demo layout (2026-12-04):** each demoed project is `demos/<project>/` (storyboard + assets); the two apps stay in `apps/quest/` and `apps/storybook/`. Never make per-project copies of an app folder: that breaks the two-app rule.
 
 Plan → Work → Assess → Compound. Lessons go into this file the moment they are earned; decisions update Open decisions the same session. Start order for the whole Kiroween board is THIS project first (longest pole); within it: skeleton (schema + scene primitives) → Demo Game (proves the game generation) → Slide Walkthrough (proves the second creature) → dogfood on a real project. The pre-pivot order (skeleton → PostMortem → Tarotomb) is superseded.

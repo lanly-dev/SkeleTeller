@@ -1,7 +1,7 @@
 # SkeleTeller Storybook (Slide Walkthrough) — Requirements (spec-first)
 
-> Spec status: **Requirements**. App B in `apps/slide-walkthrough/`. Replaces the
-> flat `.kiro/specs/slide-walkthrough-app.md`. Depends on the `storyboard-schema`
+> Spec status: **Requirements**. App B in `apps/storybook/`. Replaces the
+> flat `.kiro/specs/_retired/slide-walkthrough-app.md`. Depends on the `storyboard-schema`
 > spec for the contract and validator. Scope caps in `AGENTS.md` bind this spec:
 > paging, hotspots and progress only, and no live embedding of the demoed project.
 

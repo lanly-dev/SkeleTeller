@@ -39,8 +39,8 @@ skeleton/
   src/types.ts                     Storyboard, Scene, Theme types
   src/validate.test.ts             table-driven cases
   src/assets.test.ts               temp-folder cases
-  examples/sample-project.yml
-  examples/assets/                 existing placeholder PNGs
+  examples/taskflow/storyboard.yml
+  examples/taskflow/assets/        existing placeholder PNGs
   scene-types/README.md
 ```
 
@@ -93,7 +93,7 @@ function loadStoryboard(file: string): { storyboard: Storyboard } | { errors: Is
 
 `node skeleton/src/cli.ts <storyboard>` (run through `tsx`) prints one line per
 issue, then a summary with project name and scene count. With no file given it
-checks the default targets that exist: `skeleton/examples/sample-project.yml` and
+checks the default targets that exist: `skeleton/examples/taskflow/storyboard.yml` and
 every `demos/<project>/storyboard.yml`. Hooks rely on this, so they never need the saved file's path. Exit code is zero only
 when there are no errors. It exposes the root script `npm run validate -- <file>`.
 

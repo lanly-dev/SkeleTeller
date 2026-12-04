@@ -84,7 +84,7 @@ slides and the intake workflow.
   removed from the schema.
 
 ## 12. Sample and docs match
-- **Requirement:** `skeleton/examples/sample-project.yml`,
+- **Requirement:** `skeleton/examples/taskflow/storyboard.yml`,
   `skeleton/scene-types/README.md`, `skeleton/README.md` and the drafting steering
   doc describe and use the same fields.
 - **Acceptance:** The sample validates, includes a theme block, and uses

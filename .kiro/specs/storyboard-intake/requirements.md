@@ -66,8 +66,8 @@ captures into `demos/<project>/assets/`. Both apps build from `demos/<project>/`
   single `demo/` folder meant each new project replaced the last one.
 - **Requirement:** Each demoed project lives in its own `demos/<project>/` folder with
   its `storyboard.yml` and `assets/`. Adding a project never changes another one.
-  The app code stays in exactly two folders, `apps/demo-game/` and
-  `apps/slide-walkthrough/`. There is no per-project copy of an app.
+  The app code stays in exactly two folders, `apps/quest/` and
+  `apps/storybook/`. There is no per-project copy of an app.
 - **Requirement:** An app build picks its storyboard in this order: a path argument,
   then `--demo=<project>` (or the `DEMO` environment variable), then the only demo when
   there is exactly one. With several demos and no choice it stops and lists them.
