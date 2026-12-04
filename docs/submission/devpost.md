@@ -1,0 +1,218 @@
+# Devpost submission: copy and paste
+
+Each heading below is a Devpost form field, in form order. Copy the text in the
+box under it. Anything in [brackets] still needs you.
+
+---
+
+## 1. Project name
+
+```
+SkeleTeller
+```
+
+## 2. Elevator pitch (200 characters max)
+
+```
+Point Kiro at any project and get two demos from one storyboard file: a game you walk through and a storybook you page through.
+```
+
+## 3. Thumbnail
+
+Upload `assets/icon.png` (3:2 crop works best), or a screenshot of the game with the ghost at a station.
+
+---
+
+## 4. About the project (Markdown)
+
+Paste everything inside this box into the "About the project" field.
+
+````markdown
+## Inspiration
+
+Most side projects never get a good demo. Recording, editing and redoing a video every time the app changes takes days, so people skip it, and visitors leave the README without ever seeing what the project does. I wanted a tool where Kiro does that work, and where the demo is something you try, not only watch.
+
+## What it does
+
+SkeleTeller is an open-source skeleton for making project demos. You give Kiro a project folder or a public GitHub URL. A Kiro workflow reads the README and screenshots and drafts a **storyboard**: one YAML file with the project's story as scenes, captions, numbered callouts on screenshots, and a theme. You trim it, and one storyboard builds two very different apps:
+
+- **SkeleTeller Quest, a demo you play.** A ghost walks through one area per feature. Walk up to a screen to open the real screenshot with its callouts. Props wobble when you brush past, the ghost makes remarks, and a "Seen 3 / 6" counter shows what's left. It works with keyboard and touch, and respects reduced motion.
+- **SkeleTeller Storybook, a demo you read.** The same scenes become pages of an illustrated book. Turn pages yourself, tap numbered hotspots to learn what each part of the screen does, tap the drawings to make them react, or turn on read aloud.
+
+Both apps share one schema, one validator and the same five scene types. Edit one caption, rebuild, and both demos change, with no app code touched.
+
+The live demo tells the story of SpectreGram, another Kiroween entry. Kiro drafted its storyboard from nothing but SpectreGram's GitHub URL.
+
+**Who it's for:** hackathon builders, open-source maintainers and students who need to show what they built.
+
+## How I built it
+
+Kiro built the skeleton and both apps, spec-first. Everything is in `/.kiro` at the repo root:
+
+- **Specs:** four specs (storyboard schema, intake, game, storybook), each with requirements, design and tasks. Each spec was committed before its code, and the git history shows it.
+- **Steering:** one doc holds the hard rules and scope caps; another teaches Kiro how to draft a storyboard from a project.
+- **Hooks:** validate the storyboard on save, run tests when the schema changes, confirm before deleting files, and brief the agent at session start.
+- **Workflows:** `generate-storyboard` turns a folder or GitHub URL into a validated storyboard in four agent steps.
+- **Kiro Web** built half the game overnight in autonomous mode and opened a pull request. **Kiro IDE** did the visual work, checking its own screenshots from a headless browser.
+
+Stack: TypeScript, Vite, Canvas 2D, SVG, Ajv, js-yaml and Vitest, deployed to GitHub Pages with GitHub Actions. All art is drawn in code from the storyboard theme, so there are no image files to license.
+
+## Challenges I ran into
+
+- **Pivoting mid-build.** The first plan rendered a video, but a video isn't an app you can use. I switched to a playable game, and did it through the specs first so the repo stayed clean.
+- **Art with no image model.** Every drawing is SVG or canvas code. It took many rounds of screenshots, including a ghost arm that looked like a bone.
+- **Windows.** The first hooks used shell syntax that doesn't run in PowerShell 5.1, so they were rewritten to call `npm` and a small Node script.
+
+## Accomplishments that I'm proud of
+
+- One storyboard file really does build two different apps, a game and a book.
+- Kiro drafted a working storyboard for a real project from only its GitHub URL, and it passed validation on the first try.
+- 172 tests, both apps live, no login, and it works on phones.
+
+## What I learned
+
+[In your own words. For example: what spec-driven work with Kiro felt like compared with how you usually code, and what a storyboard file taught you about handing work to an agent.]
+
+## What's next for SkeleTeller
+
+- Publish it as a GitHub template so a new demo starts in one click.
+- More moods, characters and props, and demos of more projects.
+- An embed snippet so maintainers can put the storybook in their own README or docs.
+````
+
+---
+
+## 5. Built with (tags)
+
+Enter these one at a time:
+
+```
+kiro
+typescript
+vite
+html5-canvas
+svg
+ajv
+js-yaml
+vitest
+github-actions
+github-pages
+```
+
+## 6. "Try it out" links
+
+```
+https://lanly-dev.github.io/SkeleTeller/
+https://lanly-dev.github.io/SkeleTeller/quest/
+https://lanly-dev.github.io/SkeleTeller/storybook/
+https://github.com/lanly-dev/SkeleTeller
+```
+
+## 7. Video demo link
+
+```
+[YouTube URL — must be Public and under 3:00]
+```
+
+## 8. Image gallery
+
+Upload 3 to 5 screenshots (3:2 works best):
+1. The game with the "Press E to view" bubble over a station.
+2. An open station panel with numbered callouts.
+3. A Storybook spread with a hotspot note showing.
+4. `demo/storyboard.yml` open in Kiro.
+5. The `.kiro/` folder in Kiro with a spec open.
+
+---
+
+## 9. Submitter questions
+
+### Category
+
+```
+Skeleton Crew
+```
+
+### Bonus prizes
+
+```
+Bonus Blog Prize
+Social Blitz Prize
+```
+Only tick these once the posts are live. Do not tick Best Student Project, Best Startup, Best Ghost of Kiroween Past or Best Kiro Crew App.
+
+### URL to the working app
+
+```
+https://lanly-dev.github.io/SkeleTeller/
+```
+
+### Login credentials for judges
+
+```
+None needed. Both apps are public, free and need no account or install.
+```
+
+### Public GitHub repository
+
+```
+https://github.com/lanly-dev/SkeleTeller
+```
+
+### How was Kiro used?
+
+```
+Kiro built the skeleton and both apps, spec-first. All evidence is in /.kiro at the repo root.
+
+KIRO IDE vs WEB
+- Kiro IDE did the planning, specs and visual work. It drove a headless browser, took screenshots and looked at them, which caught bugs 172 unit tests could not: a ghost arm that looked like a bone, a tree hiding the character, and a back gesture that swallowed page swipes.
+- Kiro Web built the first half of the game overnight in autonomous mode from one prompt pointing at AGENTS.md and the task list. It asked no questions, made one commit per task and opened a pull request. The difference: the IDE suited work that needed eyes on the screen; Web suited well-specified tasks that could run unattended.
+
+SPEC-DRIVEN DEVELOPMENT
+Four specs in .kiro/specs/ (storyboard-schema, storyboard-intake, demo-game, slide-walkthrough), each with requirements.md, design.md and tasks.md. Each spec change was committed before the code that implements it, and tests name the requirement they check. When the project pivoted from a rendered video to a playable game, the pivot went through the specs first; the retired video specs stay in the repo marked superseded.
+Compared with vibe coding: specs let work be handed off (Kiro Web built a whole batch overnight because "done" was already written down), made changing direction safe, and held the scope when new ideas came up. [Add a sentence in your own words.]
+
+STEERING
+- project-workflow.md (always included): hard rules, stack and scope caps, such as one character who walks and interacts with no combat.
+- storyboard-drafting.md: how Kiro reads a project, picks screenshots, places callouts and writes narration in a storybook voice that stays factual.
+
+AGENT HOOKS
+- Validate Storyboard on Save: runs the validator when a storyboard is saved, so a broken storyboard is caught before any build.
+- Test Validator on Schema Changes: runs the test suite when the schema or validator changes.
+- Confirm File Deletions: asks the human before Kiro deletes a file.
+- Session Context: briefs the agent on the project rules at session start.
+
+WORKFLOWS
+generate-storyboard takes a folder or GitHub URL and runs four agent steps: analyse, draft, validate until it passes, summarise for the human. Given only SpectreGram's GitHub URL it produced a 7-scene storyboard with real screenshots that passed validation first time and built both apps. A separate two-model review workflow reviewed the repo, and its findings drove fixes to the schema and hooks.
+
+NOT USED
+Kiro CLI, MCP, Powers, custom agents and property-based testing.
+```
+
+### Pre-existing code or work disclosure
+
+```
+All code was written during the Submission Period, mainly by Kiro. No pre-existing code was carried over. The SpectreGram screenshots come from my own Kiroween 2026 project. [Confirm, and say how the app icon assets/icon.png was made.]
+```
+
+### Blog post URL
+
+```
+[URL — public, on a third-party platform, published before Dec 4 2:00 PM PT, and mentions it's part of the Kiroween 2026 hackathon]
+```
+
+### Social post URL
+
+```
+[URL — the post must start with #KiroweenHackathon26]
+```
+
+---
+
+## Before you press Submit
+
+- [ ] Every [bracket] is filled in or deleted.
+- [ ] The video is Public, under 3:00, and plays in a private window.
+- [ ] All four links open in a private window with no login.
+- [ ] The repo shows the MIT license in its About section and `/.kiro` at the root.
+- [ ] Deadline: Fri Dec 4, 2:00 PM PT.
