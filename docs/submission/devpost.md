@@ -34,14 +34,19 @@ Most side projects never get a good demo. Recording, editing and redoing a video
 
 ## What it does
 
-SkeleTeller is an open-source skeleton for making project demos. You give Kiro a project folder or a public GitHub URL. A Kiro workflow reads the README and screenshots and drafts a **storyboard**: one YAML file with the project's story as scenes, captions, numbered callouts on screenshots, and a theme. You trim it, and one storyboard builds two very different apps:
+SkeleTeller is an open-source skeleton for making project demos. You give Kiro a project folder or a public GitHub URL. A Kiro workflow reads the README and screenshots and drafts a **storyboard**: one YAML file with the project's story as scenes, captions, numbered callouts on screenshots, and a theme. You trim it, and the same storyboard feeds **two separate applications** built on the skeleton:
 
 - **SkeleTeller Quest, a demo you play.** A ghost walks through one area per feature. Walk up to a screen to open the real screenshot with its callouts. Props wobble when you brush past, the ghost makes remarks, and a "Seen 3 / 6" counter shows what's left. It works with keyboard and touch, and respects reduced motion.
 - **SkeleTeller Storybook, a demo you read.** The same scenes become pages of an illustrated book. Turn pages yourself, tap numbered hotspots to learn what each part of the screen does, tap the drawings to make them react, or turn on read aloud.
 
-Both apps share one schema, one validator and the same five scene types. Edit one caption, rebuild, and both demos change, with no app code touched.
+Both apps share one schema, one validator and the same five scene types, and each lives in its own folder (`apps/quest/` and `apps/storybook/`). Edit one caption, rebuild, and both demos change, with no app code touched.
 
-The live demo tells the story of SpectreGram, another Kiroween entry. Kiro drafted its storyboard from nothing but SpectreGram's GitHub URL.
+### Two sample projects, one skeleton
+
+The live site runs both apps on two sample projects. Each one is only a storyboard in `demos/<project>/`; the app code is the same.
+
+- **SpectreGram**, my own audio analyser, is the main demo: 7 scenes drafted by Kiro from its GitHub URL.
+- **Kiro InteractionKit**, last year's Grand Prize winner by Harpita Pandian (MIT), shows it works on a project I didn't build. Kiro drafted its storyboard from the GitHub URL alone, it passed validation first time, and both apps took on its purple-and-orange look with no code changes.
 
 **Who it's for:** hackathon builders, open-source maintainers and students who need to show what they built.
 
@@ -66,8 +71,8 @@ Stack: TypeScript, Vite, Canvas 2D, SVG, Ajv, js-yaml and Vitest, deployed to Gi
 ## Accomplishments that I'm proud of
 
 - One storyboard file really does build two different apps, a game and a book.
-- Kiro drafted a working storyboard for a real project from only its GitHub URL, and it passed validation on the first try.
-- 172 tests, both apps live, no login, and it works on phones.
+- Kiro drafted working storyboards for two real projects, including last year's Grand Prize winner, from only their GitHub URLs. Both passed validation on the first try.
+- 180 tests, both apps live for both projects, no login, and it works on phones.
 
 ## What I learned
 
@@ -105,6 +110,8 @@ github-pages
 https://lanly-dev.github.io/SkeleTeller/
 https://lanly-dev.github.io/SkeleTeller/spectregram/quest/
 https://lanly-dev.github.io/SkeleTeller/spectregram/storybook/
+https://lanly-dev.github.io/SkeleTeller/interactionkit/quest/
+https://lanly-dev.github.io/SkeleTeller/interactionkit/storybook/
 https://github.com/lanly-dev/SkeleTeller
 ```
 
@@ -122,8 +129,9 @@ Upload in this order. All are 1500×1000 (3:2) and in `docs/submission/screensho
 3. `2-quest-panel.png`: an open station with numbered callouts.
 4. `3-storybook-cover.png`: the Storybook cover.
 5. `4-storybook-hotspot.png`: a Storybook spread with a hotspot note showing.
-6. [Take yourself] `demos/spectregram/storyboard.yml` open in Kiro.
-7. [Take yourself] the `.kiro/` folder in Kiro with a spec open.
+6. `interactionkit/4-storybook-hotspot.png`: the same app on Kiro InteractionKit, in its own colours.
+7. [Take yourself] `demos/spectregram/storyboard.yml` open in Kiro.
+8. [Take yourself] the `.kiro/` folder in Kiro with a spec open.
 
 ---
 
@@ -152,7 +160,7 @@ https://lanly-dev.github.io/SkeleTeller/
 ### Login credentials for judges
 
 ```
-None needed. Both apps are public, free and need no account or install.
+None needed. Both apps are public, free and need no account or install. The landing page links to SkeleTeller Quest and SkeleTeller Storybook for each sample project.
 ```
 
 ### Public GitHub repository
@@ -167,7 +175,7 @@ https://github.com/lanly-dev/SkeleTeller
 Kiro built the skeleton and both apps, spec-first. All evidence is in /.kiro at the repo root.
 
 KIRO IDE vs WEB
-- Kiro IDE did the planning, specs and visual work. It drove a headless browser, took screenshots and looked at them, which caught bugs 172 unit tests could not: a ghost arm that looked like a bone, a tree hiding the character, and a back gesture that swallowed page swipes.
+- Kiro IDE did the planning, specs and visual work. It drove a headless browser, took screenshots and looked at them, which caught bugs 180 unit tests could not: a ghost arm that looked like a bone, a tree hiding the character, and a back gesture that swallowed page swipes.
 - Kiro Web built the first half of the game overnight in autonomous mode from one prompt pointing at AGENTS.md and the task list. It asked no questions, made one commit per task and opened a pull request. The difference: the IDE suited work that needed eyes on the screen; Web suited well-specified tasks that could run unattended.
 
 SPEC-DRIVEN DEVELOPMENT
@@ -185,7 +193,7 @@ AGENT HOOKS
 - Session Context: briefs the agent on the project rules at session start.
 
 WORKFLOWS
-generate-storyboard takes a folder or GitHub URL and runs four agent steps: analyse, draft, validate until it passes, summarise for the human. Given only SpectreGram's GitHub URL it produced a 7-scene storyboard with real screenshots that passed validation first time and built both apps. A separate two-model review workflow reviewed the repo, and its findings drove fixes to the schema and hooks.
+generate-storyboard takes a folder or GitHub URL and runs four agent steps: analyse, draft, validate until it passes, summarise for the human. Given only SpectreGram's GitHub URL it produced a 7-scene storyboard with real screenshots that passed validation first time and built both apps. It then did the same for Kiro InteractionKit, last year's Grand Prize winner, from its URL alone: 6 scenes, valid first time. A separate two-model review workflow reviewed the repo, and its findings drove fixes to the schema and hooks.
 
 NOT USED
 Kiro CLI, MCP, Powers, custom agents and property-based testing.
@@ -194,7 +202,7 @@ Kiro CLI, MCP, Powers, custom agents and property-based testing.
 ### Pre-existing code or work disclosure
 
 ```
-All code was written during the Submission Period, mainly by Kiro. No pre-existing code was carried over. The SpectreGram screenshots come from my own Kiroween 2026 project. [Confirm, and say how the app icon docs/icon.png was made.]
+All code was written during the Submission Period, mainly by Kiro. No pre-existing code was carried over. SpectreGram is my own Kiroween 2026 project, used here as a sample demo subject, not as part of this entry. The Kiro InteractionKit screenshots come from its public repository, Copyright (c) 2025 Harpita Pandian, used under the MIT License and credited in demos/interactionkit/CREDITS.md; the storyboard is not an official part of that project.
 ```
 
 ### Blog post URL
@@ -215,6 +223,6 @@ All code was written during the Submission Period, mainly by Kiro. No pre-existi
 
 - [ ] Every [bracket] is filled in or deleted.
 - [ ] The video is Public, under 3:00, and plays in a private window.
-- [ ] All four links open in a private window with no login.
+- [ ] All the "Try it out" links open in a private window with no login.
 - [ ] The repo shows the MIT license in its About section and `/.kiro` at the root.
 - [ ] Deadline: Fri Dec 4, 2:00 PM PT.
