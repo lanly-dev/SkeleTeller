@@ -11,6 +11,10 @@ SkeleTeller tells a project's story from its bones — the storyboard. Write one
 1. **SkeleTeller Quest** — A playable 2D walk-around game themed on your project: a character runs around its world, and each area conveys a feature
 2. **SkeleTeller Storybook** — An interactive, storybook-style slide walkthrough you page through yourself
 
+### Why "SkeleTeller"?
+
+**Skeleton + storyteller.** The project is a skeleton, a bare template you copy for any project, and the storyboard is the bones of that project's story. SkeleTeller tells the story from those bones, as a game you walk through and a book you page through.
+
 ## Try it
 
 - **SkeleTeller Quest:** https://lanly-dev.github.io/SkeleTeller/quest/
