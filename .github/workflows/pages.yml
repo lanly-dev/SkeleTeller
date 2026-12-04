@@ -5,6 +5,7 @@ name: Deploy apps to GitHub Pages
 #   /            landing page
 #   /quest/      the demo game
 #   /storybook/  the slide walkthrough
+#   /<name>/quest/ and /<name>/storybook/  one pair per demos/<name>/storyboard.yml
 # The storyboard is demo/storyboard.yml when the repo has one, otherwise the
 # skeleton sample, so the site always shows a working demo.
 
@@ -66,6 +67,23 @@ jobs:
           cp -r apps/demo-game/dist _site/quest
           cp -r apps/slide-walkthrough/dist _site/storybook
           touch _site/.nojekyll
+
+      # Extra demos: each demos/<name>/storyboard.yml builds the same two apps
+      # again, published at /<name>/quest/ and /<name>/storybook/.
+      - name: Build extra demos
+        run: |
+          for sb in demos/*/storyboard.yml; do
+            [ -f "$sb" ] || continue
+            name=$(basename "$(dirname "$sb")")
+            echo "Building demo: $name"
+            for pair in "demo-game:quest" "slide-walkthrough:storybook"; do
+              app=${pair%%:*}; route=${pair##*:}
+              npm run prepare -w "apps/$app" -- "../../$sb"
+              npm exec -w "apps/$app" -- vite build
+              mkdir -p "_site/$name"
+              cp -r "apps/$app/dist" "_site/$name/$route"
+            done
+          done
 
       - uses: actions/configure-pages@v5
 

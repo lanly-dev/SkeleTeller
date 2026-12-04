@@ -20,7 +20,9 @@ SkeleTeller tells a project's story from its bones — the storyboard. Write one
 - **SkeleTeller Quest:** https://lanly-dev.github.io/SkeleTeller/quest/
 - **SkeleTeller Storybook:** https://lanly-dev.github.io/SkeleTeller/storybook/
 
-Both are built from the same storyboard, `demo/storyboard.yml`: a demo of [SpectreGram](https://github.com/lanly-dev/SpectreGram), another Kiroween 2026 entry, drafted from its GitHub URL by the `generate-storyboard` workflow and trimmed by hand.
+**Second demo, Kiro InteractionKit** (last year's Grand Prize winner, drafted from its GitHub URL): [Quest](https://lanly-dev.github.io/SkeleTeller/interactionkit/quest/) · [Storybook](https://lanly-dev.github.io/SkeleTeller/interactionkit/storybook/). Its storyboard is `demos/interactionkit/storyboard.yml`; screenshot credits are in `demos/interactionkit/CREDITS.md`.
+
+The first pair is built from `demo/storyboard.yml`: a demo of [SpectreGram](https://github.com/lanly-dev/SpectreGram), another Kiroween 2026 entry, drafted from its GitHub URL by the `generate-storyboard` workflow and trimmed by hand.
 
 ## What is This?
 

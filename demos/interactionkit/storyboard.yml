@@ -1,0 +1,91 @@
+version: "1.0"
+
+project:
+  name: Kiro InteractionKit
+  description: A Python starter template that turns real-time hand, face and head tracking (MediaPipe + OpenCV) into simple gesture controls for games, creative apps and accessibility tools, built to be extended with Kiro specs.
+  repository: https://github.com/Harpita-P/Kiro-InteractionKit
+
+theme:
+  palette:
+    background: "#3b0551"
+    accent: "#f26a21"
+    text: "#f0efea"
+    station: "#f26a21"
+  mood: spooky
+  avatar: ghost
+
+scenes:
+  - type: title
+    title: Kiro InteractionKit
+    tagline: Gesture controls for your games and apps, without writing tracking code.
+
+  - type: feature
+    visual: assets/math-o-lantern-start.png
+    caption: Math-O-Lantern shows the kit can drive a full Pygame game with nothing but your hands.
+    narration: >-
+      The first stop is a pumpkin patch. Math-O-Lantern is a pumpkin-slicing math game
+      built on the kit, and it opens on a spooky start screen with a ghost, a slice of
+      pie and a grinning jack-o'-lantern. Hit Enter to begin, then solve the problem
+      and pinch the pumpkin with the right answer.
+
+  - type: callout
+    visual: assets/math-o-lantern-how-to-play.png
+    caption: One gesture does the work. A pinch with either hand slices the right pumpkin.
+    narration: >-
+      The rules screen explains the whole game in two lines. Solve the math problem,
+      then slice the pumpkin with the right answer. Slicing is a pinch with your left
+      or right hand, and a cursed pumpkin is the one to avoid.
+    callouts:
+      - x: 0.35
+        y: 0.40
+        label: Solve the math problem and slice the pumpkin with the right answer
+      - x: 0.42
+        y: 0.63
+        label: A pinch with your left or right hand slices
+      - x: 0.75
+        y: 0.83
+        label: The pinch gesture drawn as a hand outline
+      - x: 0.31
+        y: 0.85
+        label: Do not slice a cursed pumpkin
+
+  - type: callout
+    visual: assets/holo-board-launch.png
+    caption: Holo-Board proves the kit also fits creative tools. Four gestures replace the whole toolbar.
+    narration: >-
+      The next stop is a lightboard. Holo-Board lets you annotate an image in mid-air
+      while it records, and its launch screen lists the gestures. Point to draw, open
+      your palm to stop, make a rock sign to clear, and close your palm to change
+      colors. Saving the recording downloads a video with audio included.
+    callouts:
+      - x: 0.25
+        y: 0.48
+        label: Point with your index finger to activate the pen
+      - x: 0.25
+        y: 0.59
+        label: Make a rock sign to clear the screen
+      - x: 0.25
+        y: 0.78
+        label: Save the recording to download a video with audio
+
+  - type: code
+    caption: Setup is a clone, one script and a run command. Camera access is the only extra step.
+    narration: >-
+      Getting started is short. Clone the repository, run the setup script for your
+      system, and start either sample app. From there, Kiro specs turn a plain-language
+      description into a design and tasks for your own gesture app.
+    code:
+      language: bash
+      snippet: |
+        git clone https://github.com/Harpita-P/Kiro-InteractionKit.git
+        cd Kiro-InteractionKit
+        .\setup.bat   # Windows; ./setup.sh on macOS / Linux
+        python my_apps/Math-O-Lantern/main.py
+      highlight_lines: [3, 4]
+
+  - type: outro
+    caption: Describe the app you want, and let Kiro build it on gestures. Start from the repository.
+    narration: >-
+      That is the tour. One kit gives you 10 hand, 6 head and 3 face gestures behind a
+      simple controller API, with Kiro hooks, steering and specs to extend it. The
+      repository holds everything you need to build your own.
